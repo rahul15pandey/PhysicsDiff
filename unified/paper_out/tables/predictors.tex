@@ -1,0 +1,28 @@
+\begin{table}[!tbp]
+\centering
+\caption{Test error of the explained predictor $f$ and of the three validators. Wind farm: all hourly test windows of the test period (RMSE of the next-hour mean power in kW). For reference, persistence of the last hour's mean power attains 197\,kW and the physics reference forecaster 196\,kW. C-MAPSS: official last window of each test unit (RMSE in cycles and PHM08 score); batteries: all test windows of the held-out cell (RMSE in discharge cycles); synthetic fleet: all test windows (RMSE in load blocks).}
+\label{tab:predictors}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccc}
+\toprule
+ & \multicolumn{2}{c}{LSTM $f$ (explained)} & CNN $h$ (critic) & Trees $g$ (validator) & GRU (diagnostic) \\
+\cmidrule(lr){2-3}
+Data set & RMSE & Score & RMSE & RMSE & RMSE \\
+\midrule
+Wind farm (kW) & 171 & -- & 172 & 175 & 170 \\
+\midrule
+FD001 & 14.30 & 455 & 14.56 & 13.02 & 13.73 \\
+FD002 & 15.14 & 1202 & 17.40 & 15.42 & 15.81 \\
+FD003 & 13.62 & 420 & 15.32 & 13.79 & 14.28 \\
+FD004 & 18.14 & 2531 & 19.69 & 18.31 & 18.99 \\
+\midrule
+Battery, test B0005 & 39.31 & -- & 28.90 & 8.74 & 42.36 \\
+Battery, test B0006 & 20.08 & -- & 11.29 & 9.52 & 11.79 \\
+Battery, test B0018 & 36.86 & -- & 19.32 & 10.04 & 25.70 \\
+\midrule
+Synthetic fleet & 2.93 & -- & 3.97 & 3.82 & 2.97 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

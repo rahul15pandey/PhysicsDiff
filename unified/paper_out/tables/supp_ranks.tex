@@ -1,0 +1,19 @@
+\begin{table}[h]
+\centering
+\caption{Average robust-VP ranks (lower is better; scores averaged over the two values of $\Delta$). Seven data sets: Friedman $p=1.3\times10^{-3}$, Nemenyi CD $=3.41$. Four domains: the four C-MAPSS subsets, which come from one simulator, are averaged into one domain before ranking (Friedman $p=0.21$, Nemenyi CD $=4.50$; with four blocks the test has little power, so these ranks are descriptive). Bonferroni--Dunn: each method against Wachter-CF over the seven data sets, $p$-values adjusted over the six comparisons; one-sided (the method ranks better than Wachter-CF) and two-sided.}
+\label{tab:ranks}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Method & Seven data sets & Four domains & $p_{\mathrm{BD}}$ one-sided & $p_{\mathrm{BD}}$ two-sided \\
+\midrule
+PhysDiffCF & 2.57 & 2.25 & 0.028 & 0.056 \\
+Wachter-CF & 5.57 & 5.25 & \multicolumn{2}{c}{control} \\
+DiCE & 6.29 & 5.75 & 1.000 & 1.000 \\
+Registry-CF & 4.71 & 4.50 & 1.000 & 1.000 \\
+VAE-CF & 3.57 & 4.00 & 0.250 & 0.500 \\
+PhysVAE-CF & 2.14 & 2.75 & 0.009 & 0.018 \\
+NUN & 3.14 & 3.50 & 0.106 & 0.213 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+{
+  "PhysDiffCF": {
+    "150.0": {
+      "lam_phys": 0.03,
+      "lam_rul": 0.1,
+      "margin_frac": 1.0,
+      "rho": 0.3
+    },
+    "300.0": {
+      "lam_phys": 0.1,
+      "lam_rul": 0.1,
+      "margin_frac": 1.0,
+      "rho": 0.1
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "n_queries": 300,
+  "repeats": 2,
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "experiments": {
+    "FD001": {
+      "delta": 10.0,
+      "n_queries": 300,
+      "methods": {
+        "PhysDiffCF": {
+          "seconds_per_query": 0.004116090536117554,
+          "sd": 0.00012195150057474737
+        },
+        "Wachter-CF": {
+          "seconds_per_query": 0.03685095191001892,
+          "sd": 0.0004291760921478274
+        },
+        "DiCE": {
+          "seconds_per_query": 0.04384866992632548,
+          "sd": 0.00021649797757466657
+        },
+        "Registry-CF": {
+          "seconds_per_query": 0.44506354649861657,
+          "sd": 0.05442729552586875
+        },
+        "VAE-CF": {
+          "seconds_per_query": 0.04755412737528483,
+          "sd": 0.008673702081044513
+        },
+        "PhysVAE-CF": {
+          "seconds_per_query": 0.4929551720619202,
+          "sd": 0.001450463930765783
+        },
+        "NUN (retrieval)": {
+          "seconds_per_query": 0.0007206114133199056,
+          "sd": 0.0003262138366699218
+        }
+      }
+    },
+    "Battery-B0005": {
+      "delta": 5.0,
+      "n_queries": 33,
+      "methods": {
+        "PhysDiffCF": {
+          "seconds_per_query": 0.14562307704578747,
+          "sd": 0.07553898204456676
+        },
+        "Wachter-CF": {
+          "seconds_per_query": 0.4053766366207239,
+          "sd": 0.0011152715393991375
+        },
+        "DiCE": {
+          "seconds_per_query": 0.4795441880370631,
+          "sd": 0.004313299150177946
+        },
+        "Registry-CF": {
+          "seconds_per_query": 0.6336386528882114,
+          "sd": 0.08314486344655353
+        },
+        "VAE-CF": {
+          "seconds_per_query": 0.4252745852325902,
+          "sd": 0.15549390605001737
+        },
+        "PhysVAE-CF": {
+          "seconds_per_query": 0.5659362547325366,
+          "sd": 0.0003017873475045785
+        },
+        "NUN (retrieval)": {
+          "seconds_per_query": 3.081018274480647e-05,
+          "sd": 2.2758137096058208e-07
+        }
+      }
+    },
+    "Paris": {
+      "delta": 10.0,
+      "n_queries": 300,
+      "methods": {
+        "PhysDiffCF": {
+          "seconds_per_query": 0.00428804079691569,
+          "sd": 1.7707347869872717e-05
+        },
+        "Wachter-CF": {
+          "seconds_per_query": 0.12967205921808878,
+          "sd": 0.025208573341369632
+        },
+        "DiCE": {
+          "seconds_per_query": 0.14704577048619588,
+          "sd": 0.011917750835418711
+        },
+        "Registry-CF": {
+          "seconds_per_query": 0.26106231729189555,
+          "sd": 0.03151908357938131
+        },
+        "VAE-CF": {
+          "seconds_per_query": 0.15712374726931255,
+          "sd": 0.04537205497423808
+        },
+        "PhysVAE-CF": {
+          "seconds_per_query": 0.2690430839856466,
+          "sd": 0.02237950166066488
+        },
+        "NUN (retrieval)": {
+          "seconds_per_query": 0.0006362013022104899,
+          "sd": 0.00014952460924784342
+        }
+      }
+    },
+    "Wind": {
+      "delta": 150.0,
+      "n_queries": 300,
+      "methods": {
+        "PhysDiffCF": {
+          "seconds_per_query": 0.012856634060541789,
+          "sd": 5.51911195119225e-05
+        },
+        "Wachter-CF": {
+          "seconds_per_query": 0.0462363600730896,
+          "sd": 0.00023504257202148354
+        },
+        "DiCE": {
+          "seconds_per_query": 0.07768431345621746,
+          "sd": 0.009573246637980141
+        },
+        "Registry-CF": {
+          "seconds_per_query": 0.15627169529596963,
+          "sd": 0.00884106477101644
+        },
+        "VAE-CF": {
+          "seconds_per_query": 0.07317747751871745,
+          "sd": 0.008831315835316975
+        },
+        "PhysVAE-CF": {
+          "seconds_per_query": 0.16641458829243977,
+          "sd": 0.017759226957956953
+        },
+        "NUN (retrieval)": {
+          "seconds_per_query": 0.0008448692162831624,
+          "sd": 2.6190280914306944e-06
+        }
+      }
+    }
+  }
+}

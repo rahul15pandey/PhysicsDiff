@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\caption{Hyperparameters selected on validation windows. PhysDiffCF: $\rho/\lambda_{\text{tgt}}/\lambda_{\text{con}}/\mu$; PhysVAE-CF: initial constraint weight$/\mu$ (latent settings inherited from VAE-CF); Wachter-CF: $\lambda_0/\mu$; DiCE: proximity weight$/\mu$; Registry-CF: constraint weight$/\mu$ ($\lambda_0$ inherited from Wachter-CF); VAE-CF: latent penalty$/$posterior temperature$/\mu$; target-guided diffusion tuned on its own grid: $\rho/\lambda_{\text{tgt}}/\mu$. $^\dagger$: value outside the initial grid, reached by the grid extension.}
+\label{tab:selected}
+\scriptsize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccccccc}
+\toprule
+Data set & $\Delta$ & PhysDiffCF & PhysVAE-CF & Wachter-CF & DiCE & Registry-CF & VAE-CF & Target only \\
+\midrule
+Wind & 150 & 0.3 / 0.3$^\dagger$ / 0.03 / 0.1 & 1000$^\dagger$ / 0.5 & 0.1 / 1 & 62.5$^\dagger$ / 1 & 100$^\dagger$ / 1 & 0.1 / 1 / 0.1 & 0.3 / 0.1 / 0.5 \\
+Wind & 300 & 0.3 / 1$^\dagger$ / 0.03 / 0.1 & 100000$^\dagger$ / 1 & 0.1 / 1 & 62.5$^\dagger$ / 1 & 1000$^\dagger$ / 1 & 1000$^\dagger$ / 1 / 0.5 & 0.3 / 0.1 / 0.1 \\
+FD001 & 10 & 0.1 / 0.3$^\dagger$ / 0.03 / 0.5 & 10 / 1 & 100$^\dagger$ / 0.5 & 0.5 / 1 & 1 / 1 & 1 / 0.125$^\dagger$ / 1 & 0.1 / 0.1 / 1 \\
+FD001 & 20 & 0.5 / 0.1 / 0.03 / 1 & 10000$^\dagger$ / 1 & 1 / 1 & 0.5 / 1 & 1 / 1 & 0.1 / 1 / 1 & 0.5 / 0.03 / 1 \\
+FD002 & 10 & 0.1 / 0.3$^\dagger$ / 0.03 / 0.1 & 1000$^\dagger$ / 1 & 100$^\dagger$ / 0.5 & 0.5 / 1 & 10 / 1 & 1 / 0.5 / 1 & 0.05$^\dagger$ / 0.03 / 1 \\
+FD002 & 20 & 0.5 / 0.03 / 0.1 / 1 & 100000$^\dagger$ / 1 & 10$^\dagger$ / 0.5 & 0.5 / 0.5 & 1 / 1 & 1 / 0.5 / 0.5 & 0.5 / 0.03 / 0.5 \\
+FD003 & 10 & 0.1 / 0.3$^\dagger$ / 0.03 / 1 & 10 / 1 & 100$^\dagger$ / 1 & 0.5 / 1 & 0.1 / 1 & 1 / 1 / 1 & 0.02$^\dagger$ / 0.1 / 1 \\
+FD003 & 20 & 0.2 / 0.3$^\dagger$ / 0.03 / 1 & 0.1$^\dagger$ / 0.5 & 100$^\dagger$ / 0.5 & 2.5$^\dagger$ / 1 & 1 / 1 & 0.0001$^\dagger$ / 1 / 0.5 & 0.1 / 0.1 / 1 \\
+FD004 & 10 & 0.1 / 0.3$^\dagger$ / 0.1 / 0.5 & 10000$^\dagger$ / 1 & 100$^\dagger$ / 0.5 & 0.5 / 1 & 10 / 1 & 1 / 0.5 / 1 & 0.02$^\dagger$ / 0.1 / 0.5 \\
+FD004 & 20 & 0.1 / 0.3$^\dagger$ / 0.1 / 1 & 1000$^\dagger$ / 0.5 & 10$^\dagger$ / 1 & 0.5 / 1 & 1 / 1 & 1 / 1 / 0.5 & 0.3 / 0.1 / 0.5 \\
+Battery-B0005 & 5 & 0.85$^\dagger$ / 0.1 / 0.1 / 1 & 1 / 1 & 0.1 / 1 & 0.5 / 1 & 1 / 1 & 100$^\dagger$ / 0.5 / 1 & 0.7 / 0.1 / 1 \\
+Battery-B0005 & 10 & 0.7 / 1$^\dagger$ / 0.1 / 1 & 10 / 0.1 & 0.001$^\dagger$ / 0.1 & 0.1 / 0.1 & 0.1 / 0.1 & 1 / 2$^\dagger$ / 0.1 & 0.85$^\dagger$ / 0.1 / 0.5 \\
+Battery-B0006 & 5 & 0.3 / 0.3$^\dagger$ / 0.1 / 0.1 & 1000$^\dagger$ / 1 & 0.01$^\dagger$ / 1 & 0.5 / 1 & 1 / 1 & 0.1 / 1 / 1 & 0.3 / 0.1 / 1 \\
+Battery-B0006 & 10 & 0.2 / 0.1 / 0.3$^\dagger$ / 1 & 10000$^\dagger$ / 0.5 & 0.1 / 1 & 2.5$^\dagger$ / 1 & 10 / 1 & 0.1 / 0.125$^\dagger$ / 0.5 & 0.3 / 0.03 / 1 \\
+Battery-B0018 & 5 & 0.3 / 0.1 / 0.01$^\dagger$ / 1 & 10 / 0.5 & 1000$^\dagger$ / 0.5 & 0.5 / 1 & 1000$^\dagger$ / 0.5 & 0.1 / 0.125$^\dagger$ / 0.5 & 0.3 / 0.1 / 1 \\
+Battery-B0018 & 10 & 0.3 / 0.1 / 0.1 / 0.5 & 1000$^\dagger$ / 0.5 & 1000$^\dagger$ / 0.5 & 0.5 / 1 & 10 / 0.5 & 100$^\dagger$ / 1 / 0.5 & 0.3 / 0.1 / 0.5 \\
+Paris & 10 & 0.1 / 0.1 / 0.03 / 1 & 10 / 0.5 & 1 / 0.5 & 2.5$^\dagger$ / 0.1 & 10 / 1 & 1 / 0.25$^\dagger$ / 0.1 & 0.3 / 0.03 / 1 \\
+Paris & 20 & 0.3 / 1$^\dagger$ / 0.03 / 0.1 & 1000$^\dagger$ / 0.5 & 10$^\dagger$ / 0.1 & 2.5$^\dagger$ / 0.1 & 10 / 0.5 & 1 / 0.5 / 0.1 & 0.3 / 0.1 / 0.1 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

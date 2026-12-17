@@ -1,0 +1,19 @@
+{
+  "20.0": {
+    "params": {
+      "lam_latent": 0.1,
+      "latent_temp": 1.0,
+      "lr": 0.01,
+      "margin_frac": 0.5
+    },
+    "metrics": {
+      "robust_vp": 0.2933333333333334,
+      "valid": 0.9955555555555556,
+      "independent_valid": 0.7014814814814815,
+      "in_envelope": 0.3903703703703704,
+      "physics_ok": 0.46814814814814815,
+      "valid_oracle": 0.7907407407407407,
+      "proximity": 0.2922563035648178
+    }
+  }
+}

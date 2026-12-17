@@ -1,0 +1,99 @@
+{
+  "delta": 5.0,
+  "n_queries": 75,
+  "unique_real": 57,
+  "rul_gap_mean": 0.7978593707084656,
+  "rul_gap_max": 4.416872978210449,
+  "methods": {
+    "Real (training units)": {
+      "score": 0.26955253896430376,
+      "accuracy": 0.7695525389643038,
+      "n_per_class": 75,
+      "distinct_windows": 121
+    },
+    "PhysDiffCF": {
+      "score": 0.13454212454212444,
+      "accuracy": 0.6345421245421244,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "Wachter-CF": {
+      "score": 0.12787545787545773,
+      "accuracy": 0.6278754578754577,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "DiCE": {
+      "score": 0.09454212454212452,
+      "accuracy": 0.5945421245421245,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "Registry-CF": {
+      "score": 0.12787545787545773,
+      "accuracy": 0.6278754578754577,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "VAE-CF": {
+      "score": 0.09454212454212452,
+      "accuracy": 0.5945421245421245,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "PhysVAE-CF": {
+      "score": 0.09454212454212452,
+      "accuracy": 0.5945421245421245,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "NUN (retrieval)": {
+      "score": 0.2630575307045895,
+      "accuracy": 0.7630575307045895,
+      "n_per_class": 75,
+      "distinct_windows": 96
+    },
+    "Target-only (tuned)": {
+      "score": 0.12787545787545773,
+      "accuracy": 0.6278754578754577,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "SDEdit (no guidance)": {
+      "score": 0.11739926739926732,
+      "accuracy": 0.6173992673992673,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "Target-only (DiME-style)": {
+      "score": 0.13454212454212444,
+      "accuracy": 0.6345421245421244,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "Constraint-only": {
+      "score": 0.12406593406593402,
+      "accuracy": 0.624065934065934,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "Symmetric MSE target": {
+      "score": 0.09739926739926741,
+      "accuracy": 0.5973992673992674,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "Unanchored (rho=1)": {
+      "score": 0.28692307692307695,
+      "accuracy": 0.786923076923077,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    },
+    "PhysDiffCF (transferred)": {
+      "score": 0.1197802197802198,
+      "accuracy": 0.6197802197802198,
+      "n_per_class": 75,
+      "distinct_windows": 132
+    }
+  }
+}

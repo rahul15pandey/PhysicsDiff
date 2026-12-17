@@ -1,0 +1,25 @@
+{
+  "n_rows": 10000,
+  "n_segments": 120,
+  "wear_increment_counts": {
+    "2": 5927,
+    "3": 2963,
+    "5": 990
+  },
+  "lag1_autocorrelation_within_segments": {
+    "Air temperature [K]": 0.9125144030136338,
+    "Process temperature [K]": 0.9272448750842487,
+    "Rotational speed [rpm]": -0.02772001642302671,
+    "Torque [Nm]": -0.011454875587652857
+  },
+  "correlation_with_tool_wear": {
+    "Air temperature [K]": 0.013852827663167137,
+    "Process temperature [K]": 0.013487517120005102,
+    "Rotational speed [rpm]": 0.00022308484018728958,
+    "Torque [Nm]": -0.003092781440768237
+  },
+  "window_length": 30,
+  "n_test_windows": 1623,
+  "constant_predictor_test_rmse_min": 39.743335462530744,
+  "previous_lstm_test_rmse_min": 39.7
+}

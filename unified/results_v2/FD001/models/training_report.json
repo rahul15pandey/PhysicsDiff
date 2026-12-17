@@ -1,0 +1,484 @@
+{
+  "experiment": "FD001",
+  "summary": "FD001: F=14, T=30, RUL cap=125 | train 14042 windows / 80 units | val 3689 windows / 20 units | test 10196 windows / 100 units | prior 14042 windows / 80 units",
+  "meta": {
+    "dataset": "cmapss",
+    "subset": "FD001",
+    "train_units": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      74,
+      75,
+      77,
+      78,
+      79,
+      80,
+      81,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      92,
+      93,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "val_units": [
+      6,
+      9,
+      10,
+      11,
+      12,
+      14,
+      17,
+      21,
+      28,
+      37,
+      38,
+      53,
+      73,
+      76,
+      82,
+      83,
+      84,
+      91,
+      94,
+      95
+    ],
+    "n_test_units": 100,
+    "n_conditions": 1
+  },
+  "predictor": {
+    "lstm": {
+      "spec": {
+        "hidden_dim": 64,
+        "num_layers": 1,
+        "dropout": 0.3
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 12.079603008418829,
+          "best_epoch": 29
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 11.596330568251194,
+          "best_epoch": 34
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 12.443242163467085,
+          "best_epoch": 17
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 12.393581435958053,
+          "best_epoch": 20
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 11.742417435365342,
+          "best_epoch": 19
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 11.896103174871026,
+          "best_epoch": 13
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 12.279027144567651,
+          "best_epoch": 17
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 12.35577486600331,
+          "best_epoch": 12
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 14.133391508634256,
+          "mae": 9.887924765174928,
+          "score": 44266.95454589122,
+          "n": 10196
+        },
+        "last_window": {
+          "rmse": 14.29709899984114,
+          "mae": 10.422064361572266,
+          "score": 455.04166047579844,
+          "n": 100
+        }
+      }
+    },
+    "cnn": {
+      "spec": {
+        "channels": 32,
+        "kernel_size": 5,
+        "dropout": 0.2
+      },
+      "selection": [
+        {
+          "spec": {
+            "channels": 32,
+            "kernel_size": 5,
+            "dropout": 0.2
+          },
+          "val_rmse": 13.314346887197424,
+          "best_epoch": 2
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 15.446378114664773,
+          "mae": 11.82465206515139,
+          "score": 63581.180789021484,
+          "n": 10196
+        },
+        "last_window": {
+          "rmse": 14.55963914692012,
+          "mae": 11.159092798233033,
+          "score": 423.28971746652843,
+          "n": 100
+        }
+      }
+    },
+    "gru": {
+      "spec": {
+        "hidden_dim": 64,
+        "num_layers": 1,
+        "dropout": 0.1
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 12.082428428955332,
+          "best_epoch": 17
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 14.074691225359434,
+          "mae": 10.669615552022252,
+          "score": 33925.17316499865,
+          "n": 10196
+        },
+        "last_window": {
+          "rmse": 13.725177775993973,
+          "mae": 10.329555416107178,
+          "score": 341.1013745880253,
+          "n": 100
+        }
+      }
+    },
+    "tree": {
+      "spec": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 3,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "test": {
+        "all_windows": {
+          "rmse": 14.620914294856625,
+          "mae": 10.768135418083842,
+          "score": 34627.46306339966,
+          "n": 10196
+        },
+        "last_window": {
+          "rmse": 13.024007565577458,
+          "mae": 9.347231508316309,
+          "score": 279.80141148546534,
+          "n": 100
+        }
+      }
+    }
+  },
+  "diffusion": {
+    "selection": [
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0005,
+        "val_mse": 0.30877460107026683,
+        "best_epoch": 35,
+        "epochs_run": 51,
+        "params": 4353550,
+        "seconds": 776.2006740570068
+      },
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0002,
+        "val_mse": 0.3091089081802076,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4353550,
+        "seconds": 1172.6519956588745
+      }
+    ],
+    "selected": {
+      "base_channels": 32,
+      "channel_mults": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "lr": 0.0005
+    },
+    "alpha_bar_T": 2.4285407107527135e-07
+  },
+  "sindy": [
+    {
+      "target": "Sensor4",
+      "window": 25,
+      "threshold": 0.1,
+      "heldout_r2": 0.1785547952393458,
+      "n_active": 3,
+      "library_size": 21,
+      "enabled": true,
+      "equation": "dSensor4/dt = +0.014 +0.004*Sensor4 +0.006*Sensor11",
+      "window_candidates": {
+        "7": 0.011991702320072295,
+        "11": 0.0516824522154089,
+        "15": 0.09918761784700447,
+        "21": 0.14888227074641358,
+        "25": 0.1785547952393458
+      }
+    },
+    {
+      "target": "Sensor11",
+      "window": 25,
+      "threshold": 0.2,
+      "heldout_r2": 0.19061902611307902,
+      "n_active": 2,
+      "library_size": 21,
+      "enabled": true,
+      "equation": "dSensor11/dt = +0.014 +0.010*Sensor11",
+      "window_candidates": {
+        "7": 0.019331183269223673,
+        "11": 0.06881664008746691,
+        "15": 0.12308009623661864,
+        "21": 0.16838658321824806,
+        "25": 0.19061902611307902
+      }
+    },
+    {
+      "target": "Sensor12",
+      "window": 25,
+      "threshold": 0.1,
+      "heldout_r2": 0.14470578831398673,
+      "n_active": 6,
+      "library_size": 21,
+      "enabled": true,
+      "equation": "dSensor12/dt = -0.012 +0.002*Sensor12 -0.004*Sensor11 -0.003*Sensor4 +0.002*Sensor7 -0.002*Sensor13^2",
+      "window_candidates": {
+        "7": 0.012588365750765829,
+        "11": 0.03872202822254334,
+        "15": 0.0707042796806332,
+        "21": 0.12120562344453456,
+        "25": 0.14470578831398673
+      }
+    }
+  ],
+  "registry": {
+    "families": [
+      "range",
+      "rate",
+      "trend",
+      "dynamics",
+      "gaspath",
+      "health"
+    ],
+    "tau": {
+      "range": 0.00012242741649970412,
+      "rate": 0.004139281343668699,
+      "trend": 0.00012362220149952918,
+      "dynamics": 0.0031658161897212267,
+      "gaspath": 0.2526104152202606,
+      "health": 0.00016712886281311512
+    },
+    "spread": {
+      "range": 0.001,
+      "rate": 0.0014316129963845015,
+      "trend": 0.001,
+      "dynamics": 0.001,
+      "gaspath": 0.01877567172050476,
+      "health": 0.001
+    },
+    "trend_features": {
+      "Sensor2": 1,
+      "Sensor3": 1,
+      "Sensor4": 1,
+      "Sensor7": -1,
+      "Sensor8": 1,
+      "Sensor11": 1,
+      "Sensor12": -1,
+      "Sensor13": 1,
+      "Sensor15": 1,
+      "Sensor17": 1,
+      "Sensor20": -1,
+      "Sensor21": -1
+    },
+    "real_in_envelope": {
+      "train": 0.9628258347511292,
+      "val": 0.9484955072402954,
+      "test": 0.962632417678833
+    },
+    "real_test_in_family": {
+      "range": 0.9978423118591309,
+      "rate": 1.0,
+      "trend": 0.9863672256469727,
+      "dynamics": 0.9986268877983093,
+      "gaspath": 0.9867594838142395,
+      "health": 0.9870537519454956
+    }
+  },
+  "vae": {
+    "best_val_elbo": 104.07388305664062,
+    "val_recon_mae": 0.3707599639892578,
+    "latent_dim": 16
+  },
+  "seconds": 2223.5319793224335,
+  "physics": [
+    {
+      "family": "gaspath",
+      "rank": 2,
+      "train_explained": 0.7891935013301921,
+      "heldout_r2": 0.8141333071294803
+    },
+    {
+      "family": "health",
+      "train_units_increasing": 1.0,
+      "val_units_increasing": 1.0
+    }
+  ]
+}

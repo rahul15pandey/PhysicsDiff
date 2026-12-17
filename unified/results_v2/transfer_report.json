@@ -1,0 +1,245 @@
+{
+  "FD001": {
+    "settings": {
+      "PhysDiffCF": {
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.3
+        },
+        "20.0": {
+          "lam_phys": 0.1,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        }
+      }
+    },
+    "changed": true,
+    "sources": [
+      "Battery-B0005",
+      "Battery-B0006",
+      "Battery-B0018",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "FD002": {
+    "settings": {
+      "PhysDiffCF": {
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.3
+        },
+        "20.0": {
+          "lam_phys": 0.1,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        }
+      }
+    },
+    "changed": true,
+    "sources": [
+      "Battery-B0005",
+      "Battery-B0006",
+      "Battery-B0018",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "FD003": {
+    "settings": {
+      "PhysDiffCF": {
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.3
+        },
+        "20.0": {
+          "lam_phys": 0.1,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        }
+      }
+    },
+    "changed": true,
+    "sources": [
+      "Battery-B0005",
+      "Battery-B0006",
+      "Battery-B0018",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "FD004": {
+    "settings": {
+      "PhysDiffCF": {
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.3
+        },
+        "20.0": {
+          "lam_phys": 0.1,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        }
+      }
+    },
+    "changed": true,
+    "sources": [
+      "Battery-B0005",
+      "Battery-B0006",
+      "Battery-B0018",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "Battery-B0005": {
+    "settings": {
+      "PhysDiffCF": {
+        "5.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        },
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.2
+        }
+      }
+    },
+    "changed": false,
+    "sources": [
+      "FD001",
+      "FD002",
+      "FD003",
+      "FD004",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "Battery-B0006": {
+    "settings": {
+      "PhysDiffCF": {
+        "5.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        },
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.2
+        }
+      }
+    },
+    "changed": false,
+    "sources": [
+      "FD001",
+      "FD002",
+      "FD003",
+      "FD004",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "Battery-B0018": {
+    "settings": {
+      "PhysDiffCF": {
+        "5.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        },
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.2
+        }
+      }
+    },
+    "changed": false,
+    "sources": [
+      "FD001",
+      "FD002",
+      "FD003",
+      "FD004",
+      "Paris",
+      "Wind"
+    ]
+  },
+  "Paris": {
+    "settings": {
+      "PhysDiffCF": {
+        "10.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.3
+        },
+        "20.0": {
+          "lam_phys": 0.1,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        }
+      }
+    },
+    "changed": true,
+    "sources": [
+      "Battery-B0005",
+      "Battery-B0006",
+      "Battery-B0018",
+      "FD001",
+      "FD002",
+      "FD003",
+      "FD004",
+      "Wind"
+    ]
+  },
+  "Wind": {
+    "settings": {
+      "PhysDiffCF": {
+        "150.0": {
+          "lam_phys": 0.03,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.3
+        },
+        "300.0": {
+          "lam_phys": 0.1,
+          "lam_rul": 0.1,
+          "margin_frac": 1.0,
+          "rho": 0.1
+        }
+      }
+    },
+    "changed": true,
+    "sources": [
+      "Battery-B0005",
+      "Battery-B0006",
+      "Battery-B0018",
+      "FD001",
+      "FD002",
+      "FD003",
+      "FD004",
+      "Paris"
+    ]
+  }
+}

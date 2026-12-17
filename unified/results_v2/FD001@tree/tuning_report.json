@@ -1,0 +1,3600 @@
+{
+  "n_queries": 100,
+  "query_index": [
+    53,
+    79,
+    122,
+    130,
+    262,
+    271,
+    315,
+    458,
+    467,
+    481,
+    486,
+    499,
+    507,
+    612,
+    631,
+    633,
+    662,
+    672,
+    673,
+    674,
+    684,
+    746,
+    797,
+    808,
+    811,
+    983,
+    1204,
+    1216,
+    1232,
+    1234,
+    1257,
+    1342,
+    1367,
+    1374,
+    1388,
+    1404,
+    1406,
+    1408,
+    1516,
+    1532,
+    1542,
+    1558,
+    1639,
+    1646,
+    1655,
+    1669,
+    1676,
+    1769,
+    1823,
+    1866,
+    1946,
+    1947,
+    1971,
+    2103,
+    2119,
+    2160,
+    2171,
+    2185,
+    2187,
+    2208,
+    2270,
+    2300,
+    2301,
+    2315,
+    2329,
+    2337,
+    2353,
+    2377,
+    2392,
+    2524,
+    2552,
+    2563,
+    2757,
+    2790,
+    2926,
+    2928,
+    2947,
+    2948,
+    2954,
+    2976,
+    3009,
+    3034,
+    3061,
+    3067,
+    3101,
+    3103,
+    3115,
+    3121,
+    3149,
+    3164,
+    3181,
+    3185,
+    3350,
+    3384,
+    3543,
+    3588,
+    3589,
+    3602,
+    3645,
+    3671
+  ],
+  "rule": "Select the hyperparameters of PhysDiffCF and of every baseline on validation windows.\n\nMinimal edits can be adversarial: in a pilot on FD001, input-space\noptimization reached the target with a mean change of 0.01 standardized units\nand was never valid for an independently trained predictor. Selection\ntherefore rewards robustness to model multiplicity. One rule for all methods:\n\n    maximize the robust VP rate, i.e. the fraction of candidates that are valid\n    for the explained predictor f AND for a validation critic h (by default a 1D-CNN\n    trained independently; see pipeline.ROLES) AND inside the calibrated constraint envelope,\n    subject to mean proximity <= B,\n\nwhere B is the median distance from a query to its nearest unlike neighbour\n(a real training window that already meets the target). Ties are broken by\nlower proximity; if no setting meets the budget, the closest one is taken.\nEvery method can trade proximity for robustness through the target margin m.\nThe critic h is never used to generate counterfactuals; the test-time\nrobustness check uses a model of a different family (gradient-boosted trees on\nwindow statistics) that plays no part in generation or tuning.\n\nUsage: python tune_methods.py --experiment FD001 [--quick]\n",
+  "targets": {
+    "10.0": {
+      "proximity_budget": 0.4890890121459961,
+      "methods": {
+        "PhysDiffCF": {
+          "rows": [
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.036666665226221085,
+              "vp": 0.8033333420753479,
+              "valid": 0.8033333420753479,
+              "critic_valid": 0.036666665226221085,
+              "in_envelope": 1.0,
+              "proximity": 0.1704467236995697,
+              "seconds": 3.8064661026000977
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.029999999329447746,
+              "vp": 0.8033333420753479,
+              "valid": 0.8033333420753479,
+              "critic_valid": 0.029999999329447746,
+              "in_envelope": 1.0,
+              "proximity": 0.17253512144088745,
+              "seconds": 7.952267169952393
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.06333333253860474,
+              "vp": 0.8199999928474426,
+              "valid": 0.8199999928474426,
+              "critic_valid": 0.06333333253860474,
+              "in_envelope": 1.0,
+              "proximity": 0.17440249025821686,
+              "seconds": 2.72672700881958
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.029999999329447746,
+              "vp": 0.8266666531562805,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.029999999329447746,
+              "in_envelope": 1.0,
+              "proximity": 0.17065881192684174,
+              "seconds": 6.083518981933594
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.046666666865348816,
+              "vp": 0.8166666626930237,
+              "valid": 0.8166666626930237,
+              "critic_valid": 0.046666666865348816,
+              "in_envelope": 1.0,
+              "proximity": 0.17284385859966278,
+              "seconds": 5.964078903198242
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.0533333346247673,
+              "vp": 0.8299999833106995,
+              "valid": 0.8299999833106995,
+              "critic_valid": 0.0533333346247673,
+              "in_envelope": 1.0,
+              "proximity": 0.17487727105617523,
+              "seconds": 2.6798486709594727
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.1066666692495346,
+              "vp": 0.8833333253860474,
+              "valid": 0.903333306312561,
+              "critic_valid": 0.12999999523162842,
+              "in_envelope": 0.9700000286102295,
+              "proximity": 0.21583887934684753,
+              "seconds": 7.525384187698364
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.2133333384990692,
+              "vp": 0.8833333253860474,
+              "valid": 0.9300000071525574,
+              "critic_valid": 0.2433333396911621,
+              "in_envelope": 0.9300000071525574,
+              "proximity": 0.22963112592697144,
+              "seconds": 2.776001214981079
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.25999999046325684,
+              "vp": 0.79666668176651,
+              "valid": 0.8766666650772095,
+              "critic_valid": 0.3466666638851166,
+              "in_envelope": 0.8966666460037231,
+              "proximity": 0.24519291520118713,
+              "seconds": 5.90129017829895
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.15000000596046448,
+              "vp": 0.9233333468437195,
+              "valid": 0.9300000071525574,
+              "critic_valid": 0.16333332657814026,
+              "in_envelope": 0.9866666793823242,
+              "proximity": 0.21481117606163025,
+              "seconds": 5.076929330825806
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.2266666740179062,
+              "vp": 0.8899999856948853,
+              "valid": 0.9066666960716248,
+              "critic_valid": 0.25333333015441895,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.2289118468761444,
+              "seconds": 3.5067174434661865
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.2566666603088379,
+              "vp": 0.8600000143051147,
+              "valid": 0.9200000166893005,
+              "critic_valid": 0.3033333420753479,
+              "in_envelope": 0.9300000071525574,
+              "proximity": 0.24217799305915833,
+              "seconds": 2.6954832077026367
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.1366666704416275,
+              "vp": 0.9133333563804626,
+              "valid": 0.9133333563804626,
+              "critic_valid": 0.14000000059604645,
+              "in_envelope": 1.0,
+              "proximity": 0.2872019112110138,
+              "seconds": 8.483819484710693
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.16333332657814026,
+              "vp": 0.9100000262260437,
+              "valid": 0.9100000262260437,
+              "critic_valid": 0.17000000178813934,
+              "in_envelope": 1.0,
+              "proximity": 0.28918999433517456,
+              "seconds": 9.895908832550049
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.1899999976158142,
+              "vp": 0.9200000166893005,
+              "valid": 0.9200000166893005,
+              "critic_valid": 0.19333332777023315,
+              "in_envelope": 1.0,
+              "proximity": 0.29044297337532043,
+              "seconds": 10.780478715896606
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.12999999523162842,
+              "vp": 0.9166666865348816,
+              "valid": 0.9166666865348816,
+              "critic_valid": 0.13333334028720856,
+              "in_envelope": 1.0,
+              "proximity": 0.28757262229919434,
+              "seconds": 8.918569326400757
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.16333332657814026,
+              "vp": 0.9333333373069763,
+              "valid": 0.9333333373069763,
+              "critic_valid": 0.16333332657814026,
+              "in_envelope": 1.0,
+              "proximity": 0.2888205945491791,
+              "seconds": 8.80390739440918
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.1899999976158142,
+              "vp": 0.9466666579246521,
+              "valid": 0.949999988079071,
+              "critic_valid": 0.1966666728258133,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.29043686389923096,
+              "seconds": 8.727486371994019
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.2566666603088379,
+              "vp": 0.9466666579246521,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.28333333134651184,
+              "in_envelope": 0.9833333492279053,
+              "proximity": 0.31448981165885925,
+              "seconds": 8.676913261413574
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.3766666650772095,
+              "vp": 0.9466666579246521,
+              "valid": 0.9666666388511658,
+              "critic_valid": 0.4000000059604645,
+              "in_envelope": 0.9700000286102295,
+              "proximity": 0.324431449174881,
+              "seconds": 8.505342960357666
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.4233333468437195,
+              "vp": 0.9266666769981384,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.46000000834465027,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.3362303078174591,
+              "seconds": 8.489126443862915
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.25999999046325684,
+              "vp": 0.9700000286102295,
+              "valid": 0.9700000286102295,
+              "critic_valid": 0.27666667103767395,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.31081274151802063,
+              "seconds": 8.61159086227417
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.3033333420753479,
+              "vp": 0.9599999785423279,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.3199999928474426,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.32057008147239685,
+              "seconds": 8.505347967147827
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.44999998807907104,
+              "vp": 0.9466666579246521,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.4566666781902313,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.3332015872001648,
+              "seconds": 8.477833032608032
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.18333333730697632,
+              "vp": 0.9566666483879089,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.1899999976158142,
+              "in_envelope": 1.0,
+              "proximity": 0.3688885569572449,
+              "seconds": 11.389774322509766
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.2133333384990692,
+              "vp": 0.95333331823349,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.21666666865348816,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.3702843189239502,
+              "seconds": 14.594935894012451
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.25,
+              "vp": 0.9666666388511658,
+              "valid": 0.9666666388511658,
+              "critic_valid": 0.25333333015441895,
+              "in_envelope": 1.0,
+              "proximity": 0.3716229796409607,
+              "seconds": 11.493292331695557
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.17000000178813934,
+              "vp": 0.949999988079071,
+              "valid": 0.949999988079071,
+              "critic_valid": 0.17666666209697723,
+              "in_envelope": 1.0,
+              "proximity": 0.3689921200275421,
+              "seconds": 14.127960443496704
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.20999999344348907,
+              "vp": 0.9599999785423279,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.2133333384990692,
+              "in_envelope": 1.0,
+              "proximity": 0.3704310953617096,
+              "seconds": 11.067854166030884
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.25,
+              "vp": 0.9599999785423279,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.25333333015441895,
+              "in_envelope": 1.0,
+              "proximity": 0.3715328872203827,
+              "seconds": 11.127816200256348
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.28999999165534973,
+              "vp": 0.9833333492279053,
+              "valid": 0.9833333492279053,
+              "critic_valid": 0.2966666519641876,
+              "in_envelope": 1.0,
+              "proximity": 0.3873906135559082,
+              "seconds": 14.249715328216553
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.38999998569488525,
+              "vp": 0.9766666889190674,
+              "valid": 0.9900000095367432,
+              "critic_valid": 0.4000000059604645,
+              "in_envelope": 0.9833333492279053,
+              "proximity": 0.39515364170074463,
+              "seconds": 11.443581342697144
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.4633333384990692,
+              "vp": 0.9599999785423279,
+              "valid": 0.9866666793823242,
+              "critic_valid": 0.49666666984558105,
+              "in_envelope": 0.9700000286102295,
+              "proximity": 0.40454527735710144,
+              "seconds": 14.410732507705688
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.28999999165534973,
+              "vp": 0.9766666889190674,
+              "valid": 0.9766666889190674,
+              "critic_valid": 0.30000001192092896,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.38573533296585083,
+              "seconds": 12.578780889511108
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.3633333444595337,
+              "vp": 0.9766666889190674,
+              "valid": 0.9766666889190674,
+              "critic_valid": 0.3733333349227905,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.393063485622406,
+              "seconds": 11.081549644470215
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.4633333384990692,
+              "vp": 0.9700000286102295,
+              "valid": 0.9800000190734863,
+              "critic_valid": 0.47333332896232605,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.4013485908508301,
+              "seconds": 14.388909816741943
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.28999999165534973,
+              "vp": 0.9800000190734863,
+              "valid": 0.9800000190734863,
+              "critic_valid": 0.28999999165534973,
+              "in_envelope": 1.0,
+              "proximity": 0.465628057718277,
+              "seconds": 19.880140781402588
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.33000001311302185,
+              "vp": 0.9833333492279053,
+              "valid": 0.9833333492279053,
+              "critic_valid": 0.33000001311302185,
+              "in_envelope": 1.0,
+              "proximity": 0.4665103554725647,
+              "seconds": 20.24398922920227
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.3799999952316284,
+              "vp": 0.9833333492279053,
+              "valid": 0.9833333492279053,
+              "critic_valid": 0.3799999952316284,
+              "in_envelope": 1.0,
+              "proximity": 0.46812084317207336,
+              "seconds": 22.827380418777466
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3033333420753479,
+              "vp": 0.9866666793823242,
+              "valid": 0.9866666793823242,
+              "critic_valid": 0.30666667222976685,
+              "in_envelope": 1.0,
+              "proximity": 0.46598026156425476,
+              "seconds": 20.578171253204346
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.3333333432674408,
+              "vp": 0.9633333086967468,
+              "valid": 0.9633333086967468,
+              "critic_valid": 0.3333333432674408,
+              "in_envelope": 1.0,
+              "proximity": 0.466495156288147,
+              "seconds": 19.563220739364624
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.3733333349227905,
+              "vp": 0.9733333587646484,
+              "valid": 0.9733333587646484,
+              "critic_valid": 0.3766666650772095,
+              "in_envelope": 1.0,
+              "proximity": 0.46748149394989014,
+              "seconds": 19.66728186607361
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.4233333468437195,
+              "vp": 0.9833333492279053,
+              "valid": 0.9833333492279053,
+              "critic_valid": 0.4300000071525574,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.47829702496528625,
+              "seconds": 24.439697742462158
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.476666659116745,
+              "vp": 0.9800000190734863,
+              "valid": 0.9833333492279053,
+              "critic_valid": 0.4933333396911621,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.4825740456581116,
+              "seconds": 19.927767753601074
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.5799999833106995,
+              "vp": 0.9666666388511658,
+              "valid": 1.0,
+              "critic_valid": 0.6033333539962769,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.4891373813152313,
+              "seconds": 26.29126286506653
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3866666555404663,
+              "vp": 0.9666666388511658,
+              "valid": 0.9700000286102295,
+              "critic_valid": 0.3933333456516266,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.47462961077690125,
+              "seconds": 24.07938241958618
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.46000000834465027,
+              "vp": 0.9733333587646484,
+              "valid": 0.9766666889190674,
+              "critic_valid": 0.4699999988079071,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.47976258397102356,
+              "seconds": 19.693490028381348
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.5699999928474426,
+              "vp": 0.9833333492279053,
+              "valid": 0.9900000095367432,
+              "critic_valid": 0.5766666531562805,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.4824405908584595,
+              "seconds": 22.683136224746704
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3799999952316284,
+              "vp": 0.9566666483879089,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.38333332538604736,
+              "in_envelope": 1.0,
+              "proximity": 0.5257483720779419,
+              "seconds": 31.374918937683105
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.4166666567325592,
+              "vp": 0.9666666388511658,
+              "valid": 0.9666666388511658,
+              "critic_valid": 0.4166666567325592,
+              "in_envelope": 1.0,
+              "proximity": 0.5257652997970581,
+              "seconds": 31.811243295669556
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.476666659116745,
+              "vp": 0.9566666483879089,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.476666659116745,
+              "in_envelope": 1.0,
+              "proximity": 0.5273841619491577,
+              "seconds": 29.139819622039795
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3700000047683716,
+              "vp": 0.9466666579246521,
+              "valid": 0.9466666579246521,
+              "critic_valid": 0.3733333349227905,
+              "in_envelope": 1.0,
+              "proximity": 0.5250908136367798,
+              "seconds": 27.455069065093994
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.3866666555404663,
+              "vp": 0.9566666483879089,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.38999998569488525,
+              "in_envelope": 1.0,
+              "proximity": 0.5251732468605042,
+              "seconds": 29.66108250617981
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.44999998807907104,
+              "vp": 0.9599999785423279,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.46000000834465027,
+              "in_envelope": 1.0,
+              "proximity": 0.5265870690345764,
+              "seconds": 30.172738790512085
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.4566666781902313,
+              "vp": 0.9633333086967468,
+              "valid": 0.9700000286102295,
+              "critic_valid": 0.4699999988079071,
+              "in_envelope": 0.9866666793823242,
+              "proximity": 0.5354124307632446,
+              "seconds": 34.78749203681946
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5266666412353516,
+              "vp": 0.9800000190734863,
+              "valid": 0.9866666793823242,
+              "critic_valid": 0.5299999713897705,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.5385132431983948,
+              "seconds": 37.88037037849426
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6633333563804626,
+              "vp": 0.9900000095367432,
+              "valid": 0.9933333396911621,
+              "critic_valid": 0.6633333563804626,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.5430495738983154,
+              "seconds": 37.85835838317871
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.46000000834465027,
+              "vp": 0.9800000190734863,
+              "valid": 0.9800000190734863,
+              "critic_valid": 0.4633333384990692,
+              "in_envelope": 1.0,
+              "proximity": 0.5323023200035095,
+              "seconds": 43.1003053188324
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5199999809265137,
+              "vp": 0.9933333396911621,
+              "valid": 0.996666669845581,
+              "critic_valid": 0.5233333110809326,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.5352346897125244,
+              "seconds": 39.01697278022766
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.5866666436195374,
+              "vp": 0.9766666889190674,
+              "valid": 0.9800000190734863,
+              "critic_valid": 0.5933333039283752,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.5384851098060608,
+              "seconds": 48.101921796798706
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.3,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.4866666793823242,
+              "vp": 0.8033333420753479,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.6499999761581421,
+              "in_envelope": 0.8033333420753479,
+              "proximity": 0.5213057398796082,
+              "seconds": 52.897921562194824,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.3,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.49000000953674316,
+              "vp": 0.7333333492279053,
+              "valid": 0.7866666913032532,
+              "critic_valid": 0.7300000190734863,
+              "in_envelope": 0.7333333492279053,
+              "proximity": 0.5386593341827393,
+              "seconds": 47.06243419647217,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.3,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.5066666603088379,
+              "vp": 0.6833333373069763,
+              "valid": 0.7666666507720947,
+              "critic_valid": 0.79666668176651,
+              "in_envelope": 0.6833333373069763,
+              "proximity": 0.5600437521934509,
+              "seconds": 45.62595582008362,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.3,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.41333332657814026,
+              "vp": 0.9700000286102295,
+              "valid": 0.9766666889190674,
+              "critic_valid": 0.41999998688697815,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.4713510274887085,
+              "seconds": 48.70268130302429,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.3,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.4633333384990692,
+              "vp": 0.9700000286102295,
+              "valid": 0.9766666889190674,
+              "critic_valid": 0.4633333384990692,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.47332078218460083,
+              "seconds": 46.246370792388916,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.3,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.476666659116745,
+              "vp": 0.9566666483879089,
+              "valid": 0.9666666388511658,
+              "critic_valid": 0.4833333194255829,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.471064954996109,
+              "seconds": 47.251362800598145,
+              "extension": true
+            }
+          ],
+          "selected": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        },
+        "Wachter-CF": {
+          "rows": [
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.9466666579246521,
+              "valid": 0.9766666889190674,
+              "critic_valid": 0.0,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.033192213624715805,
+              "seconds": 189.68978023529053
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.013333333656191826,
+              "vp": 0.9433333277702332,
+              "valid": 1.0,
+              "critic_valid": 0.013333333656191826,
+              "in_envelope": 0.9433333277702332,
+              "proximity": 0.04789154604077339,
+              "seconds": 151.91604685783386
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.036666665226221085,
+              "vp": 0.8899999856948853,
+              "valid": 0.9933333396911621,
+              "critic_valid": 0.07000000029802322,
+              "in_envelope": 0.8933333158493042,
+              "proximity": 0.07436702400445938,
+              "seconds": 138.4485092163086
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 1.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.013333333656191826,
+              "vp": 0.8966666460037231,
+              "valid": 0.9933333396911621,
+              "critic_valid": 0.013333333656191826,
+              "in_envelope": 0.8999999761581421,
+              "proximity": 0.07957066595554352,
+              "seconds": 128.9635512828827
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 1.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.023333333432674408,
+              "vp": 0.8899999856948853,
+              "valid": 1.0,
+              "critic_valid": 0.04333333298563957,
+              "in_envelope": 0.8899999856948853,
+              "proximity": 0.09566183388233185,
+              "seconds": 129.4605450630188
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 1.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.07333333045244217,
+              "vp": 0.8500000238418579,
+              "valid": 0.996666669845581,
+              "critic_valid": 0.12666666507720947,
+              "in_envelope": 0.8533333539962769,
+              "proximity": 0.11064908653497696,
+              "seconds": 130.5766065120697
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 10.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.019999999552965164,
+              "vp": 0.8666666746139526,
+              "valid": 0.9933333396911621,
+              "critic_valid": 0.023333333432674408,
+              "in_envelope": 0.8700000047683716,
+              "proximity": 0.0965709462761879,
+              "seconds": 278.1546998023987,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 10.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.03999999910593033,
+              "vp": 0.8633333444595337,
+              "valid": 0.996666669845581,
+              "critic_valid": 0.05666666850447655,
+              "in_envelope": 0.8666666746139526,
+              "proximity": 0.10551661252975464,
+              "seconds": 258.43613743782043,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 10.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.10999999940395355,
+              "vp": 0.8333333134651184,
+              "valid": 0.996666669845581,
+              "critic_valid": 0.1733333319425583,
+              "in_envelope": 0.8366666436195374,
+              "proximity": 0.11816492676734924,
+              "seconds": 257.90408539772034,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 100.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.013333333656191826,
+              "vp": 0.8700000047683716,
+              "valid": 1.0,
+              "critic_valid": 0.019999999552965164,
+              "in_envelope": 0.8700000047683716,
+              "proximity": 0.09928379952907562,
+              "seconds": 257.409921169281,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 100.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.04333333298563957,
+              "vp": 0.8533333539962769,
+              "valid": 0.9933333396911621,
+              "critic_valid": 0.07000000029802322,
+              "in_envelope": 0.8533333539962769,
+              "proximity": 0.10661569982767105,
+              "seconds": 242.13867449760437,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 100.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.09333333373069763,
+              "vp": 0.8266666531562805,
+              "valid": 0.9933333396911621,
+              "critic_valid": 0.15666666626930237,
+              "in_envelope": 0.8266666531562805,
+              "proximity": 0.11863324791193008,
+              "seconds": 222.2052185535431,
+              "extension": true
+            }
+          ],
+          "selected": {
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        },
+        "VAE-CF": {
+          "rows": [
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.5299999713897705,
+              "vp": 0.8966666460037231,
+              "valid": 0.9200000166893005,
+              "critic_valid": 0.5699999928474426,
+              "in_envelope": 0.9733333587646484,
+              "proximity": 0.1281479448080063,
+              "seconds": 134.5205295085907
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6966666579246521,
+              "vp": 0.9266666769981384,
+              "valid": 0.949999988079071,
+              "critic_valid": 0.7366666793823242,
+              "in_envelope": 0.9733333587646484,
+              "proximity": 0.15445396304130554,
+              "seconds": 128.17470145225525
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7799999713897705,
+              "vp": 0.9300000071525574,
+              "valid": 0.9666666388511658,
+              "critic_valid": 0.8166666626930237,
+              "in_envelope": 0.9633333086967468,
+              "proximity": 0.1950823962688446,
+              "seconds": 131.34683275222778
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.5766666531562805,
+              "vp": 0.9333333373069763,
+              "valid": 0.95333331823349,
+              "critic_valid": 0.596666693687439,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.14072400331497192,
+              "seconds": 130.39748644828796
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6800000071525574,
+              "vp": 0.9166666865348816,
+              "valid": 0.9366666674613953,
+              "critic_valid": 0.6966666579246521,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.16450496017932892,
+              "seconds": 135.7420518398285
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7666666507720947,
+              "vp": 0.9100000262260437,
+              "valid": 0.9366666674613953,
+              "critic_valid": 0.7933333516120911,
+              "in_envelope": 0.9733333587646484,
+              "proximity": 0.197990283370018,
+              "seconds": 132.3288881778717
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.5233333110809326,
+              "vp": 0.8700000047683716,
+              "valid": 0.8899999856948853,
+              "critic_valid": 0.5533333420753479,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.13416217267513275,
+              "seconds": 132.4843611717224
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6766666769981384,
+              "vp": 0.9233333468437195,
+              "valid": 0.9433333277702332,
+              "critic_valid": 0.7066666483879089,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.16262850165367126,
+              "seconds": 131.23002767562866
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.753333330154419,
+              "vp": 0.9233333468437195,
+              "valid": 0.9466666579246521,
+              "critic_valid": 0.7900000214576721,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.19898103177547455,
+              "seconds": 129.79029726982117
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.4933333396911621,
+              "vp": 0.8500000238418579,
+              "valid": 0.8700000047683716,
+              "critic_valid": 0.5533333420753479,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.13630081713199615,
+              "seconds": 129.66063833236694
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6733333468437195,
+              "vp": 0.9266666769981384,
+              "valid": 0.9466666579246521,
+              "critic_valid": 0.699999988079071,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.17103910446166992,
+              "seconds": 131.60968947410583
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7799999713897705,
+              "vp": 0.9333333373069763,
+              "valid": 0.95333331823349,
+              "critic_valid": 0.800000011920929,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.20863224565982819,
+              "seconds": 126.5947597026825
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.5866666436195374,
+              "vp": 0.9266666769981384,
+              "valid": 0.949999988079071,
+              "critic_valid": 0.6100000143051147,
+              "in_envelope": 0.9733333587646484,
+              "proximity": 0.12981490790843964,
+              "seconds": 258.45378947257996,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6866666674613953,
+              "vp": 0.9133333563804626,
+              "valid": 0.9399999976158142,
+              "critic_valid": 0.7266666889190674,
+              "in_envelope": 0.9700000286102295,
+              "proximity": 0.15300478041172028,
+              "seconds": 344.2897729873657,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7766666412353516,
+              "vp": 0.9133333563804626,
+              "valid": 0.949999988079071,
+              "critic_valid": 0.8266666531562805,
+              "in_envelope": 0.9633333086967468,
+              "proximity": 0.1919240802526474,
+              "seconds": 338.98825120925903,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.25,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.49666666984558105,
+              "vp": 0.8999999761581421,
+              "valid": 0.9200000166893005,
+              "critic_valid": 0.5233333110809326,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.12240064144134521,
+              "seconds": 337.2818913459778,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.25,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6766666769981384,
+              "vp": 0.9133333563804626,
+              "valid": 0.9466666579246521,
+              "critic_valid": 0.7133333086967468,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.15139062702655792,
+              "seconds": 335.77802634239197,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.25,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7699999809265137,
+              "vp": 0.9266666769981384,
+              "valid": 0.9599999785423279,
+              "critic_valid": 0.8066666722297668,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.18984751403331757,
+              "seconds": 391.8207001686096,
+              "extension": true
+            }
+          ],
+          "selected": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        },
+        "PhysVAE-CF": {
+          "rows": [
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.550000011920929,
+              "vp": 0.9366666674613953,
+              "valid": 0.9433333277702332,
+              "critic_valid": 0.5733333230018616,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.12949003279209137,
+              "seconds": 90.619619846344
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6700000166893005,
+              "vp": 0.9200000166893005,
+              "valid": 0.9300000071525574,
+              "critic_valid": 0.6966666579246521,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.15028195083141327,
+              "seconds": 87.15206050872803
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7666666507720947,
+              "vp": 0.9333333373069763,
+              "valid": 0.9466666579246521,
+              "critic_valid": 0.7933333516120911,
+              "in_envelope": 0.9866666793823242,
+              "proximity": 0.1914435774087906,
+              "seconds": 100.99101901054382
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.550000011920929,
+              "vp": 0.9266666769981384,
+              "valid": 0.9300000071525574,
+              "critic_valid": 0.5866666436195374,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.12691166996955872,
+              "seconds": 102.27110075950623
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6866666674613953,
+              "vp": 0.9366666674613953,
+              "valid": 0.9399999976158142,
+              "critic_valid": 0.7166666388511658,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.15650421380996704,
+              "seconds": 108.69740056991577
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.800000011920929,
+              "vp": 0.949999988079071,
+              "valid": 0.9633333086967468,
+              "critic_valid": 0.8233333230018616,
+              "in_envelope": 0.9866666793823242,
+              "proximity": 0.19335387647151947,
+              "seconds": 109.06600427627563
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.5866666436195374,
+              "vp": 0.9566666483879089,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.6133333444595337,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.12999512255191803,
+              "seconds": 112.15141582489014
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.7300000190734863,
+              "vp": 0.9566666483879089,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.7400000095367432,
+              "in_envelope": 1.0,
+              "proximity": 0.15938806533813477,
+              "seconds": 115.03786635398865
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.7933333516120911,
+              "vp": 0.9466666579246521,
+              "valid": 0.95333331823349,
+              "critic_valid": 0.8233333230018616,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.19271494448184967,
+              "seconds": 149.63633155822754
+            }
+          ],
+          "selected": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        }
+      }
+    },
+    "20.0": {
+      "proximity_budget": 0.4942288398742676,
+      "methods": {
+        "PhysDiffCF": {
+          "rows": [
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.503333330154419,
+              "valid": 0.503333330154419,
+              "critic_valid": 0.0,
+              "in_envelope": 1.0,
+              "proximity": 0.17545713484287262,
+              "seconds": 6.048959970474243
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.4866666793823242,
+              "valid": 0.4866666793823242,
+              "critic_valid": 0.0,
+              "in_envelope": 1.0,
+              "proximity": 0.17650870978832245,
+              "seconds": 6.241095304489136
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.5099999904632568,
+              "valid": 0.5099999904632568,
+              "critic_valid": 0.0,
+              "in_envelope": 1.0,
+              "proximity": 0.1771353930234909,
+              "seconds": 4.936058282852173
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.4866666793823242,
+              "valid": 0.4866666793823242,
+              "critic_valid": 0.0,
+              "in_envelope": 1.0,
+              "proximity": 0.17517729103565216,
+              "seconds": 3.980900764465332
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.476666659116745,
+              "valid": 0.476666659116745,
+              "critic_valid": 0.0,
+              "in_envelope": 1.0,
+              "proximity": 0.17686986923217773,
+              "seconds": 6.055764436721802
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.47999998927116394,
+              "valid": 0.47999998927116394,
+              "critic_valid": 0.0,
+              "in_envelope": 1.0,
+              "proximity": 0.17734555900096893,
+              "seconds": 5.949030637741089
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.023333333432674408,
+              "vp": 0.5933333039283752,
+              "valid": 0.6100000143051147,
+              "critic_valid": 0.05000000074505806,
+              "in_envelope": 0.8733333349227905,
+              "proximity": 0.24991574883460999,
+              "seconds": 4.51087498664856
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.07666666805744171,
+              "vp": 0.5433333516120911,
+              "valid": 0.6033333539962769,
+              "critic_valid": 0.1133333370089531,
+              "in_envelope": 0.8299999833106995,
+              "proximity": 0.2653904855251312,
+              "seconds": 7.586240530014038
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.10000000149011612,
+              "vp": 0.476666659116745,
+              "valid": 0.5899999737739563,
+              "critic_valid": 0.1733333319425583,
+              "in_envelope": 0.8233333230018616,
+              "proximity": 0.2778961658477783,
+              "seconds": 3.0708847045898438
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.02666666731238365,
+              "vp": 0.6299999952316284,
+              "valid": 0.6366666555404663,
+              "critic_valid": 0.046666666865348816,
+              "in_envelope": 0.9566666483879089,
+              "proximity": 0.24758687615394592,
+              "seconds": 7.305262804031372
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.06333333253860474,
+              "vp": 0.5566666722297668,
+              "valid": 0.596666693687439,
+              "critic_valid": 0.0833333358168602,
+              "in_envelope": 0.9100000262260437,
+              "proximity": 0.2652128338813782,
+              "seconds": 6.075199365615845
+            },
+            {
+              "params": {
+                "rho": 0.1,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.07333333045244217,
+              "vp": 0.5299999713897705,
+              "valid": 0.5933333039283752,
+              "critic_valid": 0.1133333370089531,
+              "in_envelope": 0.8700000047683716,
+              "proximity": 0.27463749051094055,
+              "seconds": 2.7931935787200928
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.013333333656191826,
+              "vp": 0.6899999976158142,
+              "valid": 0.6899999976158142,
+              "critic_valid": 0.01666666753590107,
+              "in_envelope": 1.0,
+              "proximity": 0.2912735044956207,
+              "seconds": 15.063907146453857
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.036666665226221085,
+              "vp": 0.6800000071525574,
+              "valid": 0.6800000071525574,
+              "critic_valid": 0.03999999910593033,
+              "in_envelope": 1.0,
+              "proximity": 0.2932070791721344,
+              "seconds": 10.345656871795654
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.05000000074505806,
+              "vp": 0.699999988079071,
+              "valid": 0.699999988079071,
+              "critic_valid": 0.05000000074505806,
+              "in_envelope": 1.0,
+              "proximity": 0.29452818632125854,
+              "seconds": 8.747720003128052
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.023333333432674408,
+              "vp": 0.70333331823349,
+              "valid": 0.70333331823349,
+              "critic_valid": 0.023333333432674408,
+              "in_envelope": 1.0,
+              "proximity": 0.2909775376319885,
+              "seconds": 10.781484365463257
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.036666665226221085,
+              "vp": 0.6866666674613953,
+              "valid": 0.6866666674613953,
+              "critic_valid": 0.036666665226221085,
+              "in_envelope": 1.0,
+              "proximity": 0.29298457503318787,
+              "seconds": 14.668989181518555
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.05000000074505806,
+              "vp": 0.6966666579246521,
+              "valid": 0.70333331823349,
+              "critic_valid": 0.05000000074505806,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.2946335971355438,
+              "seconds": 10.393161535263062
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.08666666597127914,
+              "vp": 0.7566666603088379,
+              "valid": 0.7900000214576721,
+              "critic_valid": 0.1066666692495346,
+              "in_envelope": 0.9300000071525574,
+              "proximity": 0.34216684103012085,
+              "seconds": 8.80748724937439
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.1733333319425583,
+              "vp": 0.7233333587646484,
+              "valid": 0.8100000023841858,
+              "critic_valid": 0.25333333015441895,
+              "in_envelope": 0.8899999856948853,
+              "proximity": 0.3590916395187378,
+              "seconds": 13.698351860046387
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.23000000417232513,
+              "vp": 0.6433333158493042,
+              "valid": 0.7833333611488342,
+              "critic_valid": 0.3199999928474426,
+              "in_envelope": 0.7900000214576721,
+              "proximity": 0.3779276907444,
+              "seconds": 8.77676272392273
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.07333333045244217,
+              "vp": 0.800000011920929,
+              "valid": 0.8100000023841858,
+              "critic_valid": 0.08666666597127914,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.3380832374095917,
+              "seconds": 10.3032705783844
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.18000000715255737,
+              "vp": 0.7833333611488342,
+              "valid": 0.8100000023841858,
+              "critic_valid": 0.1899999976158142,
+              "in_envelope": 0.949999988079071,
+              "proximity": 0.35711488127708435,
+              "seconds": 10.743001937866211
+            },
+            {
+              "params": {
+                "rho": 0.2,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.2666666805744171,
+              "vp": 0.7733333110809326,
+              "valid": 0.8166666626930237,
+              "critic_valid": 0.2866666615009308,
+              "in_envelope": 0.9399999976158142,
+              "proximity": 0.3716261386871338,
+              "seconds": 13.294347524642944
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.05666666850447655,
+              "vp": 0.7766666412353516,
+              "valid": 0.7766666412353516,
+              "critic_valid": 0.05666666850447655,
+              "in_envelope": 1.0,
+              "proximity": 0.37257665395736694,
+              "seconds": 17.86955237388611
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.07000000029802322,
+              "vp": 0.7833333611488342,
+              "valid": 0.7833333611488342,
+              "critic_valid": 0.07000000029802322,
+              "in_envelope": 1.0,
+              "proximity": 0.3747153580188751,
+              "seconds": 14.757169485092163
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.10999999940395355,
+              "vp": 0.7733333110809326,
+              "valid": 0.7766666412353516,
+              "critic_valid": 0.10999999940395355,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.37568503618240356,
+              "seconds": 15.056341409683228
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.05999999865889549,
+              "vp": 0.800000011920929,
+              "valid": 0.800000011920929,
+              "critic_valid": 0.05999999865889549,
+              "in_envelope": 1.0,
+              "proximity": 0.37218648195266724,
+              "seconds": 17.72844624519348
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.07999999821186066,
+              "vp": 0.7900000214576721,
+              "valid": 0.7900000214576721,
+              "critic_valid": 0.0833333358168602,
+              "in_envelope": 1.0,
+              "proximity": 0.37401044368743896,
+              "seconds": 16.291460514068604
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.1066666692495346,
+              "vp": 0.7866666913032532,
+              "valid": 0.7900000214576721,
+              "critic_valid": 0.1066666692495346,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.3759157955646515,
+              "seconds": 17.926880359649658
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.12999999523162842,
+              "vp": 0.8566666841506958,
+              "valid": 0.8733333349227905,
+              "critic_valid": 0.1599999964237213,
+              "in_envelope": 0.9466666579246521,
+              "proximity": 0.4080658555030823,
+              "seconds": 18.05160093307495
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.2633333206176758,
+              "vp": 0.8133333325386047,
+              "valid": 0.8733333349227905,
+              "critic_valid": 0.3100000023841858,
+              "in_envelope": 0.9200000166893005,
+              "proximity": 0.4276546239852905,
+              "seconds": 17.95434021949768
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.36000001430511475,
+              "vp": 0.7266666889190674,
+              "valid": 0.8766666650772095,
+              "critic_valid": 0.4533333480358124,
+              "in_envelope": 0.8233333230018616,
+              "proximity": 0.4433099925518036,
+              "seconds": 17.943204879760742
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.15666666626930237,
+              "vp": 0.8700000047683716,
+              "valid": 0.8799999952316284,
+              "critic_valid": 0.17000000178813934,
+              "in_envelope": 0.9833333492279053,
+              "proximity": 0.40453627705574036,
+              "seconds": 17.843541622161865
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.23333333432674408,
+              "vp": 0.8299999833106995,
+              "valid": 0.8600000143051147,
+              "critic_valid": 0.27000001072883606,
+              "in_envelope": 0.9633333086967468,
+              "proximity": 0.41916611790657043,
+              "seconds": 14.829553842544556
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.3400000035762787,
+              "vp": 0.8100000023841858,
+              "valid": 0.8700000047683716,
+              "critic_valid": 0.3933333456516266,
+              "in_envelope": 0.9233333468437195,
+              "proximity": 0.4361586570739746,
+              "seconds": 16.322636365890503
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.12333333492279053,
+              "vp": 0.8433333039283752,
+              "valid": 0.8433333039283752,
+              "critic_valid": 0.12666666507720947,
+              "in_envelope": 1.0,
+              "proximity": 0.4681927561759949,
+              "seconds": 28.572391510009766
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.16333332657814026,
+              "vp": 0.8700000047683716,
+              "valid": 0.8700000047683716,
+              "critic_valid": 0.16333332657814026,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.470184326171875,
+              "seconds": 21.79612636566162
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.23999999463558197,
+              "vp": 0.8666666746139526,
+              "valid": 0.8666666746139526,
+              "critic_valid": 0.23999999463558197,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.47198256850242615,
+              "seconds": 21.203572511672974
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.11666666716337204,
+              "vp": 0.8733333349227905,
+              "valid": 0.8733333349227905,
+              "critic_valid": 0.11666666716337204,
+              "in_envelope": 1.0,
+              "proximity": 0.468305766582489,
+              "seconds": 21.33303451538086
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.1733333319425583,
+              "vp": 0.8566666841506958,
+              "valid": 0.8566666841506958,
+              "critic_valid": 0.1733333319425583,
+              "in_envelope": 1.0,
+              "proximity": 0.4700685739517212,
+              "seconds": 21.25541114807129
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.20333333313465118,
+              "vp": 0.8733333349227905,
+              "valid": 0.8733333349227905,
+              "critic_valid": 0.20666666328907013,
+              "in_envelope": 1.0,
+              "proximity": 0.4722951352596283,
+              "seconds": 20.30371403694153
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.2266666740179062,
+              "vp": 0.8899999856948853,
+              "valid": 0.903333306312561,
+              "critic_valid": 0.23333333432674408,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.49264273047447205,
+              "seconds": 20.83931589126587
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.4099999964237213,
+              "vp": 0.8966666460037231,
+              "valid": 0.9399999976158142,
+              "critic_valid": 0.44999998807907104,
+              "in_envelope": 0.9233333468437195,
+              "proximity": 0.5040165185928345,
+              "seconds": 20.37906527519226
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.476666659116745,
+              "vp": 0.79666668176651,
+              "valid": 0.9366666674613953,
+              "critic_valid": 0.5699999928474426,
+              "in_envelope": 0.8399999737739563,
+              "proximity": 0.5185568928718567,
+              "seconds": 23.50455951690674
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.20000000298023224,
+              "vp": 0.9200000166893005,
+              "valid": 0.9233333468437195,
+              "critic_valid": 0.2199999988079071,
+              "in_envelope": 0.9833333492279053,
+              "proximity": 0.4876398742198944,
+              "seconds": 25.574517488479614
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.35333332419395447,
+              "vp": 0.8500000238418579,
+              "valid": 0.8866666555404663,
+              "critic_valid": 0.38333332538604736,
+              "in_envelope": 0.949999988079071,
+              "proximity": 0.4976869821548462,
+              "seconds": 26.74526810646057
+            },
+            {
+              "params": {
+                "rho": 0.5,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.4399999976158142,
+              "vp": 0.8500000238418579,
+              "valid": 0.8999999761581421,
+              "critic_valid": 0.47999998927116394,
+              "in_envelope": 0.9333333373069763,
+              "proximity": 0.5087226629257202,
+              "seconds": 23.979050636291504
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.20999999344348907,
+              "vp": 0.8600000143051147,
+              "valid": 0.8633333444595337,
+              "critic_valid": 0.2133333384990692,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.5276116728782654,
+              "seconds": 37.463624477386475
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.30000001192092896,
+              "vp": 0.8633333444595337,
+              "valid": 0.8633333444595337,
+              "critic_valid": 0.3033333420753479,
+              "in_envelope": 1.0,
+              "proximity": 0.5286467671394348,
+              "seconds": 32.24657654762268
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.34333333373069763,
+              "vp": 0.8566666841506958,
+              "valid": 0.8566666841506958,
+              "critic_valid": 0.3466666638851166,
+              "in_envelope": 1.0,
+              "proximity": 0.530564546585083,
+              "seconds": 36.2949001789093
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.20333333313465118,
+              "vp": 0.8500000238418579,
+              "valid": 0.8500000238418579,
+              "critic_valid": 0.20333333313465118,
+              "in_envelope": 1.0,
+              "proximity": 0.5268189311027527,
+              "seconds": 34.82085680961609
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.28333333134651184,
+              "vp": 0.8700000047683716,
+              "valid": 0.8700000047683716,
+              "critic_valid": 0.2866666615009308,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.5287524461746216,
+              "seconds": 33.2818284034729
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.03,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.3400000035762787,
+              "vp": 0.8633333444595337,
+              "valid": 0.8666666746139526,
+              "critic_valid": 0.34333333373069763,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.5296618342399597,
+              "seconds": 35.58275103569031
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.31333333253860474,
+              "vp": 0.8933333158493042,
+              "valid": 0.9066666960716248,
+              "critic_valid": 0.3400000035762787,
+              "in_envelope": 0.9700000286102295,
+              "proximity": 0.5453610420227051,
+              "seconds": 32.607441902160645
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.4699999988079071,
+              "vp": 0.8733333349227905,
+              "valid": 0.9399999976158142,
+              "critic_valid": 0.5099999904632568,
+              "in_envelope": 0.9133333563804626,
+              "proximity": 0.5547882318496704,
+              "seconds": 33.67148399353027
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.5400000214576721,
+              "vp": 0.8299999833106995,
+              "valid": 0.9399999976158142,
+              "critic_valid": 0.6233333349227905,
+              "in_envelope": 0.8733333349227905,
+              "proximity": 0.5650762319564819,
+              "seconds": 33.31999754905701
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3199999928474426,
+              "vp": 0.9366666674613953,
+              "valid": 0.9399999976158142,
+              "critic_valid": 0.3266666531562805,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.538209080696106,
+              "seconds": 33.43190407752991
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.4033333361148834,
+              "vp": 0.8899999856948853,
+              "valid": 0.9366666674613953,
+              "critic_valid": 0.4266666769981384,
+              "in_envelope": 0.9466666579246521,
+              "proximity": 0.5462539792060852,
+              "seconds": 32.13544774055481
+            },
+            {
+              "params": {
+                "rho": 0.7,
+                "lam_rul": 0.1,
+                "lam_phys": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.5333333611488342,
+              "vp": 0.8766666650772095,
+              "valid": 0.9166666865348816,
+              "critic_valid": 0.5799999833106995,
+              "in_envelope": 0.9433333277702332,
+              "proximity": 0.5541514158248901,
+              "seconds": 35.460543394088745
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.3,
+                "lam_phys": 0.03,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.18000000715255737,
+              "vp": 0.41999998688697815,
+              "valid": 0.5233333110809326,
+              "critic_valid": 0.7233333587646484,
+              "in_envelope": 0.41999998688697815,
+              "proximity": 0.6597541570663452,
+              "seconds": 36.94300603866577,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.3,
+                "lam_phys": 0.03,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.18666666746139526,
+              "vp": 0.27000001072883606,
+              "valid": 0.4099999964237213,
+              "critic_valid": 0.9066666960716248,
+              "in_envelope": 0.27000001072883606,
+              "proximity": 0.7555443048477173,
+              "seconds": 36.47357797622681,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.3,
+                "lam_phys": 0.03,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.09000000357627869,
+              "vp": 0.1066666692495346,
+              "valid": 0.3700000047683716,
+              "critic_valid": 0.9800000190734863,
+              "in_envelope": 0.1066666692495346,
+              "proximity": 0.8424147367477417,
+              "seconds": 37.37856364250183,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.16333332657814026,
+              "vp": 0.79666668176651,
+              "valid": 0.8633333444595337,
+              "critic_valid": 0.20666666328907013,
+              "in_envelope": 0.8433333039283752,
+              "proximity": 0.4107154607772827,
+              "seconds": 37.75859713554382,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.23000000417232513,
+              "vp": 0.6600000262260437,
+              "valid": 0.8933333158493042,
+              "critic_valid": 0.3566666543483734,
+              "in_envelope": 0.6933333277702332,
+              "proximity": 0.4290832579135895,
+              "seconds": 36.91091823577881,
+              "extension": true
+            },
+            {
+              "params": {
+                "rho": 0.3,
+                "lam_rul": 0.1,
+                "lam_phys": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.2433333396911621,
+              "vp": 0.5233333110809326,
+              "valid": 0.8933333158493042,
+              "critic_valid": 0.49000000953674316,
+              "in_envelope": 0.5533333420753479,
+              "proximity": 0.4474891126155853,
+              "seconds": 36.40232038497925,
+              "extension": true
+            }
+          ],
+          "selected": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        },
+        "Wachter-CF": {
+          "rows": [
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 0.1,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.8333333134651184,
+              "valid": 0.8766666650772095,
+              "critic_valid": 0.0,
+              "in_envelope": 0.9200000166893005,
+              "proximity": 0.05324235185980797,
+              "seconds": 108.90541219711304
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 0.1,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.006666666828095913,
+              "vp": 0.8166666626930237,
+              "valid": 0.9233333468437195,
+              "critic_valid": 0.009999999776482582,
+              "in_envelope": 0.8566666841506958,
+              "proximity": 0.08896894007921219,
+              "seconds": 92.94387674331665
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 0.1,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.046666666865348816,
+              "vp": 0.6866666674613953,
+              "valid": 0.8999999761581421,
+              "critic_valid": 0.09000000357627869,
+              "in_envelope": 0.7333333492279053,
+              "proximity": 0.13494513928890228,
+              "seconds": 88.19810676574707
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 1.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.0033333334140479565,
+              "vp": 0.7933333516120911,
+              "valid": 0.9100000262260437,
+              "critic_valid": 0.009999999776482582,
+              "in_envelope": 0.8500000238418579,
+              "proximity": 0.1036272794008255,
+              "seconds": 91.41068911552429
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 1.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.023333333432674408,
+              "vp": 0.7233333587646484,
+              "valid": 0.9233333468437195,
+              "critic_valid": 0.04333333298563957,
+              "in_envelope": 0.746666669845581,
+              "proximity": 0.13588380813598633,
+              "seconds": 88.2738208770752
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 1.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.09000000357627869,
+              "vp": 0.6233333349227905,
+              "valid": 0.9566666483879089,
+              "critic_valid": 0.15333333611488342,
+              "in_envelope": 0.6466666460037231,
+              "proximity": 0.16422584652900696,
+              "seconds": 88.38424229621887
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 10.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.0,
+              "vp": 0.7833333611488342,
+              "valid": 0.9133333563804626,
+              "critic_valid": 0.0,
+              "in_envelope": 0.8266666531562805,
+              "proximity": 0.12013360112905502,
+              "seconds": 326.024840593338,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 10.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.013333333656191826,
+              "vp": 0.7300000190734863,
+              "valid": 0.9433333277702332,
+              "critic_valid": 0.03999999910593033,
+              "in_envelope": 0.75,
+              "proximity": 0.14279967546463013,
+              "seconds": 306.9106628894806,
+              "extension": true
+            },
+            {
+              "params": {
+                "lr": 0.01,
+                "lam0": 10.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.05666666850447655,
+              "vp": 0.6000000238418579,
+              "valid": 0.9333333373069763,
+              "critic_valid": 0.15333333611488342,
+              "in_envelope": 0.6266666650772095,
+              "proximity": 0.16909398138523102,
+              "seconds": 308.3049507141113,
+              "extension": true
+            }
+          ],
+          "selected": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        },
+        "VAE-CF": {
+          "rows": [
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.36000001430511475,
+              "vp": 0.7633333206176758,
+              "valid": 0.7900000214576721,
+              "critic_valid": 0.4333333373069763,
+              "in_envelope": 0.9599999785423279,
+              "proximity": 0.20769309997558594,
+              "seconds": 89.21303868293762
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5699999928474426,
+              "vp": 0.7866666913032532,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.6333333253860474,
+              "in_envelope": 0.9399999976158142,
+              "proximity": 0.2630819082260132,
+              "seconds": 89.96531176567078
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6466666460037231,
+              "vp": 0.800000011920929,
+              "valid": 0.8433333039283752,
+              "critic_valid": 0.7066666483879089,
+              "in_envelope": 0.949999988079071,
+              "proximity": 0.31204870343208313,
+              "seconds": 90.20135974884033
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.38999998569488525,
+              "vp": 0.7799999713897705,
+              "valid": 0.8066666722297668,
+              "critic_valid": 0.46000000834465027,
+              "in_envelope": 0.9633333086967468,
+              "proximity": 0.22186808288097382,
+              "seconds": 88.93239212036133
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5699999928474426,
+              "vp": 0.8033333420753479,
+              "valid": 0.8399999737739563,
+              "critic_valid": 0.6233333349227905,
+              "in_envelope": 0.9633333086967468,
+              "proximity": 0.26310598850250244,
+              "seconds": 93.2076678276062
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6366666555404663,
+              "vp": 0.7733333110809326,
+              "valid": 0.8233333230018616,
+              "critic_valid": 0.70333331823349,
+              "in_envelope": 0.9466666579246521,
+              "proximity": 0.3137754797935486,
+              "seconds": 92.97614860534668
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.33000001311302185,
+              "vp": 0.6899999976158142,
+              "valid": 0.7099999785423279,
+              "critic_valid": 0.41999998688697815,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.21484145522117615,
+              "seconds": 96.05541372299194
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.54666668176651,
+              "vp": 0.7699999809265137,
+              "valid": 0.800000011920929,
+              "critic_valid": 0.5833333134651184,
+              "in_envelope": 0.9700000286102295,
+              "proximity": 0.2560878396034241,
+              "seconds": 112.7297134399414
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.596666693687439,
+              "vp": 0.753333330154419,
+              "valid": 0.79666668176651,
+              "critic_valid": 0.6466666460037231,
+              "in_envelope": 0.9566666483879089,
+              "proximity": 0.31614312529563904,
+              "seconds": 120.04733276367188
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.36666667461395264,
+              "vp": 0.7133333086967468,
+              "valid": 0.7333333492279053,
+              "critic_valid": 0.4233333468437195,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.22005826234817505,
+              "seconds": 100.55302143096924
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5433333516120911,
+              "vp": 0.7766666412353516,
+              "valid": 0.800000011920929,
+              "critic_valid": 0.5799999833106995,
+              "in_envelope": 0.9733333587646484,
+              "proximity": 0.2674703299999237,
+              "seconds": 96.81661033630371
+            },
+            {
+              "params": {
+                "lam_latent": 1.0,
+                "latent_temp": 1.0,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6033333539962769,
+              "vp": 0.7599999904632568,
+              "valid": 0.800000011920929,
+              "critic_valid": 0.6666666865348816,
+              "in_envelope": 0.9599999785423279,
+              "proximity": 0.3142760694026947,
+              "seconds": 96.55021929740906
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.43666666746139526,
+              "vp": 0.79666668176651,
+              "valid": 0.8199999928474426,
+              "critic_valid": 0.4933333396911621,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.2062978297472,
+              "seconds": 317.25896310806274,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5933333039283752,
+              "vp": 0.7933333516120911,
+              "valid": 0.8333333134651184,
+              "critic_valid": 0.6666666865348816,
+              "in_envelope": 0.9433333277702332,
+              "proximity": 0.26371699571609497,
+              "seconds": 312.14439511299133,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6800000071525574,
+              "vp": 0.8100000023841858,
+              "valid": 0.846666693687439,
+              "critic_valid": 0.7366666793823242,
+              "in_envelope": 0.9466666579246521,
+              "proximity": 0.3141063451766968,
+              "seconds": 310.7502040863037,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.25,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3933333456516266,
+              "vp": 0.8033333420753479,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.4333333373069763,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.20869311690330505,
+              "seconds": 311.85202860832214,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.25,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5733333230018616,
+              "vp": 0.7933333516120911,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.6399999856948853,
+              "in_envelope": 0.95333331823349,
+              "proximity": 0.26207539439201355,
+              "seconds": 329.4462196826935,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.25,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6499999761581421,
+              "vp": 0.7900000214576721,
+              "valid": 0.8399999737739563,
+              "critic_valid": 0.7066666483879089,
+              "in_envelope": 0.9366666674613953,
+              "proximity": 0.31301259994506836,
+              "seconds": 264.5161221027374,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.001,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.4399999976158142,
+              "vp": 0.79666668176651,
+              "valid": 0.8199999928474426,
+              "critic_valid": 0.503333330154419,
+              "in_envelope": 0.9599999785423279,
+              "proximity": 0.21472467482089996,
+              "seconds": 260.3443670272827,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.001,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6100000143051147,
+              "vp": 0.8100000023841858,
+              "valid": 0.8500000238418579,
+              "critic_valid": 0.6666666865348816,
+              "in_envelope": 0.9433333277702332,
+              "proximity": 0.2624349296092987,
+              "seconds": 251.33751773834229,
+              "extension": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.001,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6466666460037231,
+              "vp": 0.7900000214576721,
+              "valid": 0.846666693687439,
+              "critic_valid": 0.7166666388511658,
+              "in_envelope": 0.9200000166893005,
+              "proximity": 0.31576183438301086,
+              "seconds": 249.17816042900085,
+              "extension": true
+            }
+          ],
+          "selected": {
+            "lam_latent": 0.01,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "at_end_after_extension": []
+        },
+        "PhysVAE-CF": {
+          "rows": [
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.41999998688697815,
+              "vp": 0.8266666531562805,
+              "valid": 0.8333333134651184,
+              "critic_valid": 0.46000000834465027,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.2046196013689041,
+              "seconds": 335.3724670410156,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6066666841506958,
+              "vp": 0.8433333039283752,
+              "valid": 0.8566666841506958,
+              "critic_valid": 0.6399999856948853,
+              "in_envelope": 0.9733333587646484,
+              "proximity": 0.2603301703929901,
+              "seconds": 357.0460000038147,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6766666769981384,
+              "vp": 0.800000011920929,
+              "valid": 0.8333333134651184,
+              "critic_valid": 0.7333333492279053,
+              "in_envelope": 0.9466666579246521,
+              "proximity": 0.31172075867652893,
+              "seconds": 379.50357389450073,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.43666666746139526,
+              "vp": 0.8433333039283752,
+              "valid": 0.8433333039283752,
+              "critic_valid": 0.46000000834465027,
+              "in_envelope": 0.9866666793823242,
+              "proximity": 0.20985008776187897,
+              "seconds": 364.76786160469055,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6200000047683716,
+              "vp": 0.8433333039283752,
+              "valid": 0.8433333039283752,
+              "critic_valid": 0.6600000262260437,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.261221319437027,
+              "seconds": 379.5179269313812,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6899999976158142,
+              "vp": 0.8100000023841858,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.7366666793823242,
+              "in_envelope": 0.9666666388511658,
+              "proximity": 0.3181465268135071,
+              "seconds": 394.16500306129456,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.4399999976158142,
+              "vp": 0.8266666531562805,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.47999998927116394,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.20434418320655823,
+              "seconds": 383.2618591785431,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6066666841506958,
+              "vp": 0.8399999737739563,
+              "valid": 0.8399999737739563,
+              "critic_valid": 0.6333333253860474,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.2604817748069763,
+              "seconds": 354.74422955513,
+              "retuned": true
+            },
+            {
+              "params": {
+                "lam_latent": 0.01,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6466666460037231,
+              "vp": 0.8166666626930237,
+              "valid": 0.8299999833106995,
+              "critic_valid": 0.699999988079071,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.3073557913303375,
+              "seconds": 386.4142005443573,
+              "retuned": true
+            }
+          ],
+          "selected": {
+            "lam_latent": 0.01,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "within_budget": true,
+          "selected_grid": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "rows_superseded": [
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3766666650772095,
+              "vp": 0.7900000214576721,
+              "valid": 0.7900000214576721,
+              "critic_valid": 0.41999998688697815,
+              "in_envelope": 0.9900000095367432,
+              "proximity": 0.20398536324501038,
+              "seconds": 133.88035535812378
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5799999833106995,
+              "vp": 0.8166666626930237,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.6200000047683716,
+              "in_envelope": 0.9766666889190674,
+              "proximity": 0.2559233009815216,
+              "seconds": 138.98561835289001
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 1.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6499999761581421,
+              "vp": 0.7833333611488342,
+              "valid": 0.8266666531562805,
+              "critic_valid": 0.7133333086967468,
+              "in_envelope": 0.9399999976158142,
+              "proximity": 0.31354424357414246,
+              "seconds": 138.66849899291992
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.39666667580604553,
+              "vp": 0.8033333420753479,
+              "valid": 0.8033333420753479,
+              "critic_valid": 0.44333332777023315,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.2075900286436081,
+              "seconds": 135.38231492042542
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.5933333039283752,
+              "vp": 0.8033333420753479,
+              "valid": 0.8133333325386047,
+              "critic_valid": 0.6399999856948853,
+              "in_envelope": 0.9800000190734863,
+              "proximity": 0.2542196810245514,
+              "seconds": 125.7920708656311
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 10.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6600000262260437,
+              "vp": 0.8133333325386047,
+              "valid": 0.8366666436195374,
+              "critic_valid": 0.699999988079071,
+              "in_envelope": 0.9633333086967468,
+              "proximity": 0.31213560700416565,
+              "seconds": 134.91358923912048
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 0.1
+              },
+              "robust_vp_critic": 0.3866666555404663,
+              "vp": 0.8066666722297668,
+              "valid": 0.8066666722297668,
+              "critic_valid": 0.43666666746139526,
+              "in_envelope": 0.996666669845581,
+              "proximity": 0.21275869011878967,
+              "seconds": 136.2543225288391
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 0.5
+              },
+              "robust_vp_critic": 0.6066666841506958,
+              "vp": 0.8333333134651184,
+              "valid": 0.8333333134651184,
+              "critic_valid": 0.6333333253860474,
+              "in_envelope": 1.0,
+              "proximity": 0.2622636556625366,
+              "seconds": 139.08911180496216
+            },
+            {
+              "params": {
+                "lam_latent": 0.1,
+                "latent_temp": 0.5,
+                "lr": 0.01,
+                "lam_phys": 100.0,
+                "margin_frac": 1.0
+              },
+              "robust_vp_critic": 0.6600000262260437,
+              "vp": 0.8333333134651184,
+              "valid": 0.8366666436195374,
+              "critic_valid": 0.699999988079071,
+              "in_envelope": 0.9933333396911621,
+              "proximity": 0.3104358911514282,
+              "seconds": 131.1781361103058
+            }
+          ],
+          "at_end_after_extension": []
+        }
+      }
+    }
+  }
+}

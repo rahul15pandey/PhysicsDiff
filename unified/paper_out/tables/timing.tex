@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\caption{Wall-clock time per query in seconds on one NVIDIA GeForce GTX 1650. All methods were run in one process on the same queries (300, 33, 300, 300 per data set, explained in one batch), after a warm-up call; means of 2 runs with $K=3$ candidates.}
+\label{tab:timing}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccc}
+\toprule
+Method & FD001, $\Delta=10$ & Battery (test B0005), $\Delta=5$ & Synthetic fleet, $\Delta=10$ & Wind farm, $\Delta=150$ \\
+\midrule
+PhysDiffCF & 0.004 & 0.146 & 0.004 & 0.013 \\
+PhysVAE-CF & 0.493 & 0.566 & 0.269 & 0.166 \\
+Wachter-CF & 0.037 & 0.405 & 0.130 & 0.046 \\
+DiCE & 0.044 & 0.480 & 0.147 & 0.078 \\
+Registry-CF & 0.445 & 0.634 & 0.261 & 0.156 \\
+VAE-CF & 0.048 & 0.425 & 0.157 & 0.073 \\
+NUN & $<$0.001 & $<$0.001 & $<$0.001 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

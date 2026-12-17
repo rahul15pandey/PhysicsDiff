@@ -1,0 +1,56 @@
+{
+  "10.0": {
+    "NUN (retrieval)": {},
+    "PhysDiffCF": {
+      "rho": 0.5,
+      "lam_rul": 0.03,
+      "lam_phys": 0.01,
+      "margin_frac": 1.0
+    },
+    "Wachter-CF": {
+      "lr": 0.01,
+      "lam0": 100.0,
+      "margin_frac": 0.1
+    },
+    "VAE-CF": {
+      "lam_latent": 10.0,
+      "latent_temp": 0.5,
+      "lr": 0.01,
+      "margin_frac": 1.0
+    },
+    "PhysVAE-CF": {
+      "lam_latent": 10.0,
+      "latent_temp": 0.5,
+      "lr": 0.01,
+      "lam_phys": 100.0,
+      "margin_frac": 1.0
+    }
+  },
+  "20.0": {
+    "NUN (retrieval)": {},
+    "PhysDiffCF": {
+      "rho": 0.5,
+      "lam_rul": 0.1,
+      "lam_phys": 0.01,
+      "margin_frac": 1.0
+    },
+    "Wachter-CF": {
+      "lr": 0.01,
+      "lam0": 100.0,
+      "margin_frac": 0.5
+    },
+    "VAE-CF": {
+      "lam_latent": 0.1,
+      "latent_temp": 2.0,
+      "lr": 0.01,
+      "margin_frac": 0.5
+    },
+    "PhysVAE-CF": {
+      "lam_latent": 0.1,
+      "latent_temp": 2.0,
+      "lr": 0.01,
+      "lam_phys": 1000.0,
+      "margin_frac": 1.0
+    }
+  }
+}

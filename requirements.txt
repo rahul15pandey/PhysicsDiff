@@ -1,0 +1,10 @@
+# Python 3.10. Versions used for the paper (Windows 11, NVIDIA GTX 1650 with 4 GB, CUDA 12.1).
+# Install the PyTorch build for your CUDA version first: https://pytorch.org/get-started/locally/
+torch==2.5.1
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+joblib==1.5.3
+pyarrow==24.0.0

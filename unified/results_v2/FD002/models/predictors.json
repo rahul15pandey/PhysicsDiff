@@ -1,0 +1,119 @@
+{
+  "lstm": {
+    "spec": {
+      "hidden_dim": 64,
+      "num_layers": 1,
+      "dropout": 0.3
+    },
+    "selection": [
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 1,
+          "dropout": 0.1
+        },
+        "val_rmse": 16.48,
+        "best_epoch": 7
+      },
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 1,
+          "dropout": 0.3
+        },
+        "val_rmse": 16.28,
+        "best_epoch": 7
+      },
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 2,
+          "dropout": 0.1
+        },
+        "val_rmse": 16.29,
+        "best_epoch": 4
+      },
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 2,
+          "dropout": 0.3
+        },
+        "val_rmse": 16.33,
+        "best_epoch": 4
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 1,
+          "dropout": 0.1
+        },
+        "val_rmse": 16.34,
+        "best_epoch": 5
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 1,
+          "dropout": 0.3
+        },
+        "val_rmse": 16.36,
+        "best_epoch": 5
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 2,
+          "dropout": 0.1
+        },
+        "val_rmse": 16.59,
+        "best_epoch": 2
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 2,
+          "dropout": 0.3
+        },
+        "val_rmse": 16.54,
+        "best_epoch": 4
+      }
+    ]
+  },
+  "cnn": {
+    "spec": {
+      "channels": 32,
+      "kernel_size": 5,
+      "dropout": 0.2
+    },
+    "selection": [
+      {
+        "spec": {
+          "channels": 32,
+          "kernel_size": 5,
+          "dropout": 0.2
+        },
+        "val_rmse": 18.19,
+        "best_epoch": 1
+      }
+    ]
+  },
+  "gru": {
+    "spec": {
+      "hidden_dim": 64,
+      "num_layers": 1,
+      "dropout": 0.1
+    },
+    "selection": [
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 1,
+          "dropout": 0.1
+        },
+        "val_rmse": 16.44,
+        "best_epoch": 6
+      }
+    ]
+  }
+}
