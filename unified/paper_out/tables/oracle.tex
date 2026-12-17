@@ -1,0 +1,31 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Physical validity (Phys.), checked without a learned model. Synthetic crack-growth fleet: the physics oracle, which uses only the Paris law, confirms that the edited window lasts at least $\Delta$ load blocks longer than the query (ground truth). Wind farm: the physics reference forecaster (the power characteristic applied to the wind of the last 30 minutes) forecasts at least $\Delta$\,kW more power for the edited window than for the query (a physics-based check, not ground truth). Val.\ $g$: validity for the independent tree validator; Rob.\ VP: robust VP. Methods above the line; below it, target-guided diffusion tuned on its own grid and the diffusion ablations.}
+\label{tab:oracle}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{3}{c}{Fleet, $\Delta=10$} & \multicolumn{3}{c}{Fleet, $\Delta=20$} & \multicolumn{3}{c}{Wind, $\Delta=150$} & \multicolumn{3}{c}{Wind, $\Delta=300$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+Method & Phys. & Val.\ $g$ & Rob.\ VP & Phys. & Val.\ $g$ & Rob.\ VP & Phys. & Val.\ $g$ & Rob.\ VP & Phys. & Val.\ $g$ & Rob.\ VP \\
+\midrule
+PhysDiffCF & 0.99 & 1.00 & 1.00 & 0.96 & 0.96 & 0.96 & 0.84 & 0.99 & 0.93 & 0.87 & 0.99 & 0.92 \\
+PhysVAE-CF & 0.91 & 0.83 & 0.82 & 0.75 & 0.66 & 0.61 & 0.76 & 0.76 & 0.69 & 0.33 & 0.30 & 0.15 \\
+Wachter-CF & 0.05 & 0.29 & 0.22 & 0.03 & 0.02 & 0.01 & 0.00 & 0.96 & 0.93 & 0.00 & 0.96 & 0.87 \\
+DiCE & 0.21 & 0.10 & 0.05 & 0.09 & 0.01 & 0.00 & 0.00 & 0.95 & 0.92 & 0.00 & 0.90 & 0.82 \\
+Registry-CF & 0.22 & 0.55 & 0.54 & 0.13 & 0.25 & 0.25 & 0.00 & 0.83 & 0.83 & 0.00 & 0.70 & 0.70 \\
+VAE-CF & 0.78 & 0.59 & 0.51 & 0.66 & 0.41 & 0.21 & 0.74 & 0.76 & 0.34 & 0.33 & 0.26 & 0.03 \\
+NUN & 0.82 & 0.89 & 0.87 & 0.80 & 0.82 & 0.81 & 0.69 & 0.86 & 0.84 & 0.66 & 0.81 & 0.79 \\
+\midrule
+Target-only (tuned) & 0.99 & 1.00 & 0.98 & 0.92 & 0.93 & 0.91 & 0.73 & 0.99 & 0.84 & 0.52 & 0.97 & 0.81 \\
+No guidance & 0.13 & 0.12 & 0.09 & 0.13 & 0.13 & 0.11 & 0.11 & 0.11 & 0.08 & 0.02 & 0.02 & 0.01 \\
+Target-only (matched) & 0.99 & 1.00 & 0.89 & 0.96 & 0.97 & 0.62 & 0.83 & 0.99 & 0.83 & 0.85 & 0.99 & 0.00 \\
+Constraint-only & 0.13 & 0.12 & 0.10 & 0.13 & 0.13 & 0.12 & 0.11 & 0.11 & 0.09 & 0.02 & 0.02 & 0.01 \\
+Symmetric target loss & 0.86 & 0.58 & 0.20 & 0.96 & 0.12 & 0.00 & 0.92 & 0.78 & 0.00 & 0.73 & 0.27 & 0.00 \\
+Unanchored ($\rho=1$) & 0.99 & 1.00 & 1.00 & 0.96 & 0.96 & 0.95 & 0.97 & 0.99 & 0.99 & 0.98 & 0.99 & 0.99 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

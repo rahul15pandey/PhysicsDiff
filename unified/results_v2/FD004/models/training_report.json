@@ -1,0 +1,619 @@
+{
+  "experiment": "FD004",
+  "summary": "FD004: F=14, T=15, RUL cap=125 | train 45948 windows / 199 units | val 11815 windows / 50 units | test 37742 windows / 248 units | prior 45948 windows / 199 units",
+  "meta": {
+    "dataset": "cmapss",
+    "subset": "FD004",
+    "train_units": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      67,
+      68,
+      69,
+      70,
+      72,
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      105,
+      106,
+      107,
+      108,
+      109,
+      111,
+      113,
+      114,
+      115,
+      116,
+      117,
+      119,
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      152,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      161,
+      162,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      172,
+      173,
+      174,
+      176,
+      177,
+      178,
+      179,
+      180,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      200,
+      202,
+      203,
+      204,
+      206,
+      208,
+      210,
+      211,
+      212,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      225,
+      227,
+      228,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      237,
+      238,
+      239,
+      241,
+      242,
+      244,
+      245,
+      246,
+      248,
+      249
+    ],
+    "val_units": [
+      1,
+      6,
+      7,
+      14,
+      18,
+      26,
+      37,
+      40,
+      42,
+      55,
+      66,
+      71,
+      73,
+      75,
+      76,
+      84,
+      85,
+      92,
+      93,
+      104,
+      110,
+      112,
+      118,
+      120,
+      125,
+      130,
+      142,
+      143,
+      151,
+      153,
+      160,
+      163,
+      171,
+      175,
+      181,
+      191,
+      199,
+      201,
+      205,
+      207,
+      209,
+      213,
+      223,
+      224,
+      226,
+      229,
+      236,
+      240,
+      243,
+      247
+    ],
+    "n_test_units": 248,
+    "n_conditions": 6
+  },
+  "predictor": {
+    "lstm": {
+      "spec": {
+        "hidden_dim": 128,
+        "num_layers": 1,
+        "dropout": 0.3
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 18.76,
+          "best_epoch": 11
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 19.07,
+          "best_epoch": 20
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 19.06,
+          "best_epoch": 7
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 19.24,
+          "best_epoch": 7
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 18.95,
+          "best_epoch": 9
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 18.72,
+          "best_epoch": 19
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 18.88,
+          "best_epoch": 9
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 18.86,
+          "best_epoch": 9
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 15.43415999127312,
+          "mae": 9.948399182502028,
+          "score": 398461.9127734729,
+          "n": 37742
+        },
+        "last_window": {
+          "rmse": 18.142003856412703,
+          "mae": 13.447868693259455,
+          "score": 2530.5024451359072,
+          "n": 248
+        }
+      }
+    },
+    "cnn": {
+      "spec": {
+        "channels": 32,
+        "kernel_size": 5,
+        "dropout": 0.2
+      },
+      "selection": [
+        {
+          "spec": {
+            "channels": 32,
+            "kernel_size": 5,
+            "dropout": 0.2
+          },
+          "val_rmse": 20.63,
+          "best_epoch": 3
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 17.28497851060913,
+          "mae": 11.786918659012102,
+          "score": 554517.6051937693,
+          "n": 37742
+        },
+        "last_window": {
+          "rmse": 19.6915885806469,
+          "mae": 14.53752847640745,
+          "score": 4614.833612655773,
+          "n": 248
+        }
+      }
+    },
+    "gru": {
+      "spec": {
+        "hidden_dim": 64,
+        "num_layers": 1,
+        "dropout": 0.1
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 18.71,
+          "best_epoch": 21
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 15.826391391081632,
+          "mae": 10.024532188021645,
+          "score": 467485.87813963526,
+          "n": 37742
+        },
+        "last_window": {
+          "rmse": 18.990754200936586,
+          "mae": 13.571342935485225,
+          "score": 4035.9653514796873,
+          "n": 248
+        }
+      }
+    },
+    "tree": {
+      "spec": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 3,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "test": {
+        "all_windows": {
+          "rmse": 16.04671636906899,
+          "mae": 10.362083861297243,
+          "score": 492278.8682998207,
+          "n": 37742
+        },
+        "last_window": {
+          "rmse": 18.314710167104504,
+          "mae": 13.092580544070936,
+          "score": 2794.6344953426124,
+          "n": 248
+        }
+      }
+    }
+  },
+  "diffusion": {
+    "selection": [
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0005,
+        "val_mse": 0.2795162289286218,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4353550,
+        "seconds": 4919.461734294891
+      },
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0002,
+        "val_mse": 0.2824624591293352,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4353550,
+        "seconds": 3391.1977763175964
+      }
+    ],
+    "selected": {
+      "base_channels": 32,
+      "channel_mults": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "lr": 0.0005
+    },
+    "alpha_bar_T": 2.4285407107527135e-07
+  },
+  "sindy": [
+    {
+      "target": "Sensor4",
+      "window": 11,
+      "threshold": 0.05,
+      "heldout_r2": 0.03177895346775017,
+      "n_active": 2,
+      "library_size": 21,
+      "enabled": false,
+      "equation": "dSensor4/dt = +0.011 +0.009*Sensor11",
+      "window_candidates": {
+        "7": 0.009614527627778369,
+        "11": 0.03177895346775017
+      }
+    },
+    {
+      "target": "Sensor11",
+      "window": 11,
+      "threshold": 0.1,
+      "heldout_r2": 0.04376995951346074,
+      "n_active": 2,
+      "library_size": 21,
+      "enabled": false,
+      "equation": "dSensor11/dt = +0.012 +0.009*Sensor11",
+      "window_candidates": {
+        "7": 0.014770914204217722,
+        "11": 0.04376995951346074
+      }
+    },
+    {
+      "target": "Sensor12",
+      "window": 11,
+      "threshold": 0.1,
+      "heldout_r2": 0.14389483412838777,
+      "n_active": 3,
+      "library_size": 21,
+      "enabled": true,
+      "equation": "dSensor12/dt = -0.009*Sensor15 +0.002*Sensor12^2 +0.003*Sensor15^2",
+      "window_candidates": {
+        "7": 0.051523787338820015,
+        "11": 0.14389483412838777
+      }
+    }
+  ],
+  "physics": [
+    {
+      "family": "gaspath",
+      "rank": 4,
+      "train_explained": 0.845724542748508,
+      "heldout_r2": 0.8426498394869386
+    },
+    {
+      "family": "health",
+      "train_units_increasing": 1.0,
+      "val_units_increasing": 1.0
+    }
+  ],
+  "registry": {
+    "families": [
+      "range",
+      "rate",
+      "trend",
+      "dynamics",
+      "gaspath",
+      "health"
+    ],
+    "tau": {
+      "range": 0.0,
+      "rate": 0.008348366245627403,
+      "trend": 0.0019101171055808663,
+      "dynamics": 0.004189641680568457,
+      "gaspath": 0.24967829883098602,
+      "health": 0.003350264625623822
+    },
+    "spread": {
+      "range": 0.001,
+      "rate": 0.014600617811083794,
+      "trend": 0.0020323488861322403,
+      "dynamics": 0.00828700140118599,
+      "gaspath": 0.030406801030039787,
+      "health": 0.03065977618098259
+    },
+    "trend_features": {
+      "Sensor2": 1,
+      "Sensor3": 1,
+      "Sensor4": 1,
+      "Sensor8": 1,
+      "Sensor11": 1,
+      "Sensor13": 1,
+      "Sensor17": 1
+    },
+    "real_in_envelope": {
+      "train": 0.9353399276733398,
+      "val": 0.9562420845031738,
+      "test": 0.9494462609291077
+    },
+    "real_test_in_family": {
+      "range": 0.9948333501815796,
+      "rate": 0.982830822467804,
+      "trend": 0.982300877571106,
+      "dynamics": 0.9963436126708984,
+      "gaspath": 0.9832017421722412,
+      "health": 0.9854008555412292
+    }
+  },
+  "vae": {
+    "best_val_elbo": 52.02184295654297,
+    "val_recon_mae": 0.3494756817817688,
+    "latent_dim": 16
+  },
+  "seconds": 8652.866470813751
+}

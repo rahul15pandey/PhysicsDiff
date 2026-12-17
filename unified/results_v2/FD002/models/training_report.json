@@ -1,0 +1,638 @@
+{
+  "experiment": "FD002",
+  "summary": "FD002: F=14, T=20, RUL cap=125 | train 38713 windows / 208 units | val 10106 windows / 52 units | test 29070 windows / 259 units | prior 38713 windows / 208 units",
+  "meta": {
+    "dataset": "cmapss",
+    "subset": "FD002",
+    "train_units": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      67,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      94,
+      96,
+      97,
+      99,
+      100,
+      101,
+      102,
+      105,
+      106,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      118,
+      119,
+      120,
+      121,
+      122,
+      126,
+      128,
+      129,
+      130,
+      133,
+      135,
+      136,
+      137,
+      138,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      159,
+      160,
+      162,
+      163,
+      164,
+      165,
+      167,
+      169,
+      170,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      199,
+      200,
+      201,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      213,
+      215,
+      216,
+      217,
+      218,
+      219,
+      221,
+      222,
+      223,
+      224,
+      225,
+      227,
+      229,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      238,
+      241,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      258,
+      259,
+      260
+    ],
+    "val_units": [
+      1,
+      7,
+      18,
+      26,
+      34,
+      37,
+      40,
+      42,
+      55,
+      65,
+      66,
+      69,
+      71,
+      72,
+      75,
+      76,
+      84,
+      93,
+      95,
+      98,
+      103,
+      104,
+      110,
+      117,
+      123,
+      124,
+      125,
+      127,
+      131,
+      132,
+      134,
+      139,
+      158,
+      161,
+      166,
+      168,
+      171,
+      191,
+      198,
+      202,
+      212,
+      214,
+      220,
+      226,
+      228,
+      230,
+      237,
+      239,
+      240,
+      242,
+      256,
+      257
+    ],
+    "n_test_units": 259,
+    "n_conditions": 6
+  },
+  "predictor": {
+    "lstm": {
+      "spec": {
+        "hidden_dim": 64,
+        "num_layers": 1,
+        "dropout": 0.3
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 16.48,
+          "best_epoch": 7
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 16.28,
+          "best_epoch": 7
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 16.29,
+          "best_epoch": 4
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 16.33,
+          "best_epoch": 4
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 16.34,
+          "best_epoch": 5
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 16.36,
+          "best_epoch": 5
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 16.59,
+          "best_epoch": 2
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 16.54,
+          "best_epoch": 4
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 17.815654597208997,
+          "mae": 13.658608940552304,
+          "score": 182584.74450889762,
+          "n": 29070
+        },
+        "last_window": {
+          "rmse": 15.143848103374022,
+          "mae": 11.319952107764578,
+          "score": 1201.965592261031,
+          "n": 259
+        }
+      }
+    },
+    "cnn": {
+      "spec": {
+        "channels": 32,
+        "kernel_size": 5,
+        "dropout": 0.2
+      },
+      "selection": [
+        {
+          "spec": {
+            "channels": 32,
+            "kernel_size": 5,
+            "dropout": 0.2
+          },
+          "val_rmse": 18.19,
+          "best_epoch": 1
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 18.395821176902963,
+          "mae": 13.584931167499857,
+          "score": 369172.871967204,
+          "n": 29070
+        },
+        "last_window": {
+          "rmse": 17.403529899234954,
+          "mae": 12.62026377350207,
+          "score": 2386.922388693094,
+          "n": 259
+        }
+      }
+    },
+    "gru": {
+      "spec": {
+        "hidden_dim": 64,
+        "num_layers": 1,
+        "dropout": 0.1
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 16.44,
+          "best_epoch": 6
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 18.01780466026076,
+          "mae": 13.452049890778751,
+          "score": 205308.20010762507,
+          "n": 29070
+        },
+        "last_window": {
+          "rmse": 15.806825500542589,
+          "mae": 11.759629300374781,
+          "score": 1540.837188881243,
+          "n": 259
+        }
+      }
+    },
+    "tree": {
+      "spec": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 3,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "test": {
+        "all_windows": {
+          "rmse": 18.24871761161939,
+          "mae": 13.866014514249757,
+          "score": 195040.0874302464,
+          "n": 29070
+        },
+        "last_window": {
+          "rmse": 15.416499230548444,
+          "mae": 11.282704587263648,
+          "score": 1134.2763849699281,
+          "n": 259
+        }
+      }
+    }
+  },
+  "diffusion": {
+    "selection": [
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0005,
+        "val_mse": 0.34042067864122444,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4353550,
+        "seconds": 5251.008119344711
+      },
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0002,
+        "val_mse": 0.34220993379772624,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4353550,
+        "seconds": 3468.7064316272736
+      }
+    ],
+    "selected": {
+      "base_channels": 32,
+      "channel_mults": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "lr": 0.0005
+    },
+    "alpha_bar_T": 2.4285407107527135e-07
+  },
+  "sindy": [
+    {
+      "target": "Sensor4",
+      "window": 15,
+      "threshold": 0.05,
+      "heldout_r2": 0.0814624821247838,
+      "n_active": 5,
+      "library_size": 21,
+      "enabled": true,
+      "equation": "dSensor4/dt = +0.012 +0.004*Sensor4 +0.005*Sensor11 +0.003*Sensor15 +0.003*Sensor4*Sensor11",
+      "window_candidates": {
+        "7": 0.0121326428678592,
+        "11": 0.03309274352586966,
+        "15": 0.0814624821247838
+      }
+    },
+    {
+      "target": "Sensor11",
+      "window": 15,
+      "threshold": 0.05,
+      "heldout_r2": 0.1161774449344295,
+      "n_active": 5,
+      "library_size": 21,
+      "enabled": true,
+      "equation": "dSensor11/dt = +0.015 +0.005*Sensor11 +0.003*Sensor4 +0.003*Sensor15 +0.002*Sensor17",
+      "window_candidates": {
+        "7": 0.01845294834488298,
+        "11": 0.06371721897142457,
+        "15": 0.1161774449344295
+      }
+    },
+    {
+      "target": "Sensor12",
+      "window": 15,
+      "threshold": 0.05,
+      "heldout_r2": 0.01379542200288797,
+      "n_active": 2,
+      "library_size": 21,
+      "enabled": false,
+      "equation": "dSensor12/dt = -0.010 -0.008*Sensor11",
+      "window_candidates": {
+        "7": 0.001236554413988844,
+        "11": 0.006464168732107756,
+        "15": 0.01379542200288797
+      }
+    }
+  ],
+  "physics": [
+    {
+      "family": "gaspath",
+      "rank": 2,
+      "train_explained": 0.6500791230456919,
+      "heldout_r2": 0.6476906560954818
+    },
+    {
+      "family": "health",
+      "train_units_increasing": 1.0,
+      "val_units_increasing": 1.0
+    }
+  ],
+  "registry": {
+    "families": [
+      "range",
+      "rate",
+      "trend",
+      "dynamics",
+      "gaspath",
+      "health"
+    ],
+    "tau": {
+      "range": 0.0,
+      "rate": 0.008499253541231155,
+      "trend": 0.0011205931659787893,
+      "dynamics": 0.006106434855610132,
+      "gaspath": 0.5520972609519958,
+      "health": 0.002423765603452921
+    },
+    "spread": {
+      "range": 0.001,
+      "rate": 0.0021716721821576357,
+      "trend": 0.001,
+      "dynamics": 0.0012750286841765046,
+      "gaspath": 0.06129295378923416,
+      "health": 0.001
+    },
+    "trend_features": {
+      "Sensor2": 1,
+      "Sensor3": 1,
+      "Sensor4": 1,
+      "Sensor7": -1,
+      "Sensor8": 1,
+      "Sensor11": 1,
+      "Sensor12": -1,
+      "Sensor13": 1,
+      "Sensor15": 1,
+      "Sensor17": 1,
+      "Sensor20": -1,
+      "Sensor21": -1
+    },
+    "real_in_envelope": {
+      "train": 0.9574819803237915,
+      "val": 0.9528003334999084,
+      "test": 0.958995521068573
+    },
+    "real_test_in_family": {
+      "range": 0.9943584203720093,
+      "rate": 0.9912968873977661,
+      "trend": 0.9933608770370483,
+      "dynamics": 0.9896801114082336,
+      "gaspath": 0.9972824454307556,
+      "health": 0.9876849055290222
+    }
+  },
+  "vae": {
+    "best_val_elbo": 114.35435485839844,
+    "val_recon_mae": 0.46710634231567383,
+    "latent_dim": 16
+  },
+  "seconds": 8971.992457866669
+}

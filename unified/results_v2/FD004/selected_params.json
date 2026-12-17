@@ -1,0 +1,90 @@
+{
+  "10.0": {
+    "NUN (retrieval)": {},
+    "PhysDiffCF": {
+      "rho": 0.1,
+      "lam_rul": 0.3,
+      "lam_phys": 0.1,
+      "margin_frac": 0.5
+    },
+    "Wachter-CF": {
+      "lr": 0.01,
+      "lam0": 100.0,
+      "margin_frac": 0.5
+    },
+    "DiCE": {
+      "lam_prox": 0.5,
+      "lam_div": 0.1,
+      "lr": 0.01,
+      "margin_frac": 1.0
+    },
+    "Registry-CF": {
+      "lam_phys": 10.0,
+      "lr": 0.01,
+      "lam0": 100.0,
+      "margin_frac": 1.0
+    },
+    "VAE-CF": {
+      "lam_latent": 1.0,
+      "latent_temp": 0.5,
+      "lr": 0.01,
+      "margin_frac": 1.0
+    },
+    "PhysVAE-CF": {
+      "lam_latent": 1.0,
+      "latent_temp": 0.5,
+      "lr": 0.01,
+      "lam_phys": 10000.0,
+      "margin_frac": 1.0
+    },
+    "Target-only (tuned)": {
+      "rho": 0.02,
+      "lam_rul": 0.1,
+      "margin_frac": 0.5
+    }
+  },
+  "20.0": {
+    "NUN (retrieval)": {},
+    "PhysDiffCF": {
+      "rho": 0.1,
+      "lam_rul": 0.3,
+      "lam_phys": 0.1,
+      "margin_frac": 1.0
+    },
+    "Wachter-CF": {
+      "lr": 0.01,
+      "lam0": 10.0,
+      "margin_frac": 1.0
+    },
+    "DiCE": {
+      "lam_prox": 0.5,
+      "lam_div": 0.1,
+      "lr": 0.01,
+      "margin_frac": 1.0
+    },
+    "Registry-CF": {
+      "lam_phys": 1.0,
+      "lr": 0.01,
+      "lam0": 10.0,
+      "margin_frac": 1.0
+    },
+    "VAE-CF": {
+      "lam_latent": 1.0,
+      "latent_temp": 1.0,
+      "lr": 0.01,
+      "margin_frac": 0.5
+    },
+    "PhysVAE-CF": {
+      "lam_latent": 1.0,
+      "latent_temp": 1.0,
+      "lr": 0.01,
+      "lam_phys": 1000.0,
+      "margin_frac": 0.5
+    },
+    "Target-only (tuned)": {
+      "rho": 0.3,
+      "lam_rul": 0.1,
+      "margin_frac": 0.5
+    }
+  }
+}

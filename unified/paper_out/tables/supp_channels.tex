@@ -1,0 +1,63 @@
+\begin{table}[h]
+\centering
+\caption{Wind farm: mean change of each channel over the last hour of the window (counterfactual minus query, physical units, generation seed 0): wind speed [m/s], rotor speed [rpm], pitch [$^\circ$], power [kW], wind-speed standard deviation [m/s], temperature [$^\circ$C]; share of candidates whose wind speed rises by more than 0.1\,m/s, and share whose power rises by more than $\Delta/2$ with the wind speed within $\pm0.1$\,m/s (\%).}
+\label{tab:channels}
+\scriptsize
+\begin{tabular}{llcccccccc}
+\toprule
+$\Delta$ [kW] & Method & $\Delta v$ & $\Delta\omega$ & $\Delta\beta$ & $\Delta P$ & $\Delta\sigma_v$ & $\Delta T$ & Wind up & Power only \\
+\midrule
+150 & PhysDiffCF & +0.88 & +1.11 & -0.17 & +266 & +0.06 & +0.01 & 95 & 3 \\
+150 & PhysVAE-CF & +0.87 & +1.15 & -0.95 & +196 & +0.11 & -0.56 & 96 & 0 \\
+150 & Wachter-CF & -0.00 & +0.00 & +0.02 & +83 & +0.00 & +0.06 & 0 & 62 \\
+150 & DiCE & -0.00 & +0.00 & +0.01 & +83 & +0.00 & +0.03 & 0 & 67 \\
+150 & Registry-CF & -0.01 & +0.06 & +0.04 & +106 & -0.00 & -0.02 & 10 & 51 \\
+150 & VAE-CF & +0.97 & +1.57 & -3.93 & +180 & +0.10 & -0.75 & 100 & 0 \\
+150 & NUN & +0.90 & +1.46 & -3.89 & +165 & +0.04 & -0.00 & 90 & 1 \\
+150 & No guidance & +0.04 & +0.01 & +0.02 & +5 & -0.00 & +0.06 & 43 & 1 \\
+150 & Target-only (matched) & +0.87 & +1.08 & -0.08 & +271 & +0.06 & +0.00 & 95 & 3 \\
+150 & Constraint-only & +0.05 & +0.01 & +0.01 & +5 & -0.00 & +0.06 & 43 & 1 \\
+150 & Symmetric target loss & +2.11 & +0.33 & -3.29 & +665 & +0.86 & +4.44 & 98 & 0 \\
+150 & Unanchored ($\rho=1$) & +3.24 & +3.79 & -3.17 & +788 & +0.38 & -0.19 & 98 & 0 \\
+150 & \quad PhysDiffCF, transferred settings & +0.29 & +0.59 & +0.07 & +170 & +0.02 & -0.02 & 76 & 16 \\
+\midrule
+300 & PhysDiffCF & +1.78 & +2.06 & -0.08 & +512 & +0.16 & +0.18 & 99 & 0 \\
+300 & PhysVAE-CF & +0.81 & +1.00 & -0.03 & +207 & +0.10 & -0.32 & 83 & 0 \\
+300 & Wachter-CF & -0.00 & +0.00 & +0.11 & +169 & -0.00 & +0.23 & 0 & 60 \\
+300 & DiCE & -0.00 & +0.00 & +0.02 & +168 & -0.00 & +0.06 & 0 & 69 \\
+300 & Registry-CF & -0.07 & +0.27 & +0.81 & +205 & +0.03 & -0.34 & 15 & 35 \\
+300 & VAE-CF & +0.92 & +1.08 & -0.33 & +227 & +0.11 & -0.49 & 95 & 0 \\
+300 & NUN & +1.39 & +2.07 & -4.24 & +272 & +0.09 & +0.07 & 96 & 0 \\
+300 & No guidance & +0.04 & +0.01 & +0.02 & +5 & -0.00 & +0.06 & 43 & 0 \\
+300 & Target-only (matched) & +1.73 & +2.17 & +0.54 & +634 & +0.16 & +0.35 & 98 & 1 \\
+300 & Constraint-only & +0.05 & +0.01 & +0.01 & +5 & -0.00 & +0.06 & 43 & 0 \\
+300 & Symmetric target loss & +3.43 & +3.92 & +0.06 & +876 & +1.90 & +7.01 & 81 & 0 \\
+300 & Unanchored ($\rho=1$) & +5.01 & +4.65 & -0.86 & +1172 & +0.69 & +0.79 & 100 & 0 \\
+300 & \quad PhysDiffCF, transferred settings & +0.35 & +0.70 & +0.52 & +260 & +0.02 & -0.02 & 76 & 14 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Wind farm, explained model: tree ensemble (black box): mean change of each channel over the last hour of the window (counterfactual minus query, physical units, generation seed 0): wind speed [m/s], rotor speed [rpm], pitch [$^\circ$], power [kW], wind-speed standard deviation [m/s], temperature [$^\circ$C]; share of candidates whose wind speed rises by more than 0.1\,m/s, and share whose power rises by more than $\Delta/2$ with the wind speed within $\pm0.1$\,m/s (\%).}
+\label{tab:channels_tree}
+\scriptsize
+\begin{tabular}{llcccccccc}
+\toprule
+$\Delta$ [kW] & Method & $\Delta v$ & $\Delta\omega$ & $\Delta\beta$ & $\Delta P$ & $\Delta\sigma_v$ & $\Delta T$ & Wind up & Power only \\
+\midrule
+150 & PhysDiffCF & +0.41 & +0.53 & -0.00 & +119 & +0.03 & -0.01 & 75 & 5 \\
+150 & PhysVAE-CF & +0.83 & +1.01 & -0.01 & +203 & +0.09 & -0.13 & 86 & 0 \\
+150 & Wachter-CF & -0.00 & +0.00 & +0.17 & +54 & +0.00 & -0.00 & 0 & 1 \\
+150 & VAE-CF & +0.93 & +1.23 & -1.22 & +204 & +0.09 & -0.38 & 97 & 0 \\
+150 & NUN & +0.86 & +1.40 & -3.60 & +159 & +0.03 & -0.08 & 86 & 1 \\
+\midrule
+300 & PhysDiffCF & +0.50 & +0.68 & +0.29 & +190 & +0.04 & -0.05 & 78 & 3 \\
+300 & PhysVAE-CF & +1.15 & +1.39 & +0.03 & +290 & +0.13 & -0.23 & 88 & 0 \\
+300 & Wachter-CF & -0.00 & +0.00 & +0.47 & +102 & +0.00 & +0.01 & 2 & 0 \\
+300 & VAE-CF & +1.27 & +1.60 & -0.90 & +293 & +0.14 & -0.46 & 96 & 0 \\
+300 & NUN & +1.31 & +2.04 & -4.60 & +253 & +0.09 & +0.06 & 92 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[!tbp]
+\centering
+\caption{Physics registry per data set: number of channels with a consistent trend; SINDy models that passed held-out validation (target channel, held-out $R^2$, active library terms out of 21); physics-motivated families with their fit on the validation units (wind farm: validation period); and the share of real test windows inside the calibrated envelope. In C-MAPSS, S4 is the total temperature at the low-pressure turbine outlet (T50), S11 the static pressure at the high-pressure compressor outlet (Ps30), and S12 the ratio of fuel flow to Ps30. ``None'' means that no SINDy model reached the held-out criterion $R^2\ge0.05$; SINDy was not fitted for the crack fleet, whose dynamics the Paris-law family already represents.}
+\label{tab:registry}
+\footnotesize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcp{3.4cm}p{4.6cm}c}
+\toprule
+Data set & Trend channels & SINDy dynamics (held-out $R^2$; terms) & First-principles families (held-out fit) & Real windows in envelope (\%) \\
+\midrule
+Wind & 0 & none (best $R^2=-0.00$) & power conversion ($R^2=0.99$; $C_{p,\max}=0.50$); rotor speed and pitch ($R^2=0.97$, $0.88$; $\lambda^*=8.7$) & 96.7 \\
+FD001 & 12 & S4 (0.18; 3 terms), S11 (0.19; 2 terms), S12 (0.14; 6 terms) & gas path, $r=2$ ($R^2=0.81$); health index rising in 100\,\% of units & 96.3 \\
+FD002 & 12 & S4 (0.08; 5 terms), S11 (0.12; 5 terms) & gas path, $r=2$ ($R^2=0.65$); health index rising in 100\,\% of units & 95.9 \\
+FD003 & 8 & S4 (0.26; 2 terms), S11 (0.33; 4 terms), S12 (0.60; 4 terms) & gas path, $r=4$ ($R^2=0.90$); health index rising in 100\,\% of units & 97.5 \\
+FD004 & 7 & S12 (0.14; 3 terms) & gas path, $r=4$ ($R^2=0.84$); health index rising in 100\,\% of units & 94.9 \\
+Battery-B0005 & 3 & none (best $R^2=-0.26$) & SEI coupling ($R^2=0.07$) & 100.0 \\
+Battery-B0006 & 3 & none (best $R^2=-0.04$) & SEI coupling ($R^2=0.07$) & 82.2 \\
+Battery-B0018 & 3 & none (best $R^2=-0.05$) & SEI coupling ($R^2=0.09$) & 91.0 \\
+Paris & 3 & none & Paris law (median $\chi^2=0.53$); compliance ($R^2=0.996$; $E=70.0$\,GPa) & 96.2 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

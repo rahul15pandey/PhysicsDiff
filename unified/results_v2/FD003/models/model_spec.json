@@ -1,0 +1,32 @@
+{
+  "lstm": {
+    "hidden_dim": 128,
+    "num_layers": 1,
+    "dropout": 0.1
+  },
+  "cnn": {
+    "channels": 32,
+    "kernel_size": 5,
+    "dropout": 0.2
+  },
+  "gru": {
+    "hidden_dim": 64,
+    "num_layers": 1,
+    "dropout": 0.1
+  },
+  "diffusion": {
+    "num_steps": 100,
+    "schedule": "cosine",
+    "time_emb_dim": 64,
+    "base_channels": 32,
+    "channel_mults": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "vae": {
+    "latent_dim": 16
+  }
+}

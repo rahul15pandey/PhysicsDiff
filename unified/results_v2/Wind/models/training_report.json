@@ -1,0 +1,521 @@
+{
+  "experiment": "Wind",
+  "summary": "Wind: F=6, T=36, RUL cap=2050 | train 40000 windows / 1300 units | val 10000 windows / 805 units | test 41665 windows / 768 units | prior 40000 windows / 1300 units",
+  "meta": {
+    "dataset": "wind",
+    "farm": "Kelmarsh",
+    "turbine": {
+      "rated_power": 2050.0,
+      "rotor_diameter": 92.0,
+      "hub_elevation_m": 221.8175,
+      "p_hub": 98688.4924705413,
+      "n_turbines": 6,
+      "model": "Senvion MM92"
+    },
+    "horizon": 6,
+    "deltas": [
+      150.0,
+      300.0
+    ],
+    "periods": {
+      "train": [
+        "2017-10-01",
+        "2019-07-01"
+      ],
+      "val": [
+        "2019-07-01",
+        "2020-07-01"
+      ],
+      "test": [
+        "2020-07-01",
+        "2021-07-01"
+      ]
+    },
+    "wind_speed": "sensor_mean",
+    "filters": {
+      "train": {
+        "records": 551232,
+        "F1_missing": 15049,
+        "F2_status_curtailment": 5815,
+        "F3_range": 0,
+        "F4_stuck": 0,
+        "F5_stopped_windy": 6,
+        "F6_control_derating": 686,
+        "valid": 529676,
+        "windows": 78299
+      },
+      "val": {
+        "records": 316224,
+        "F1_missing": 2731,
+        "F2_status_curtailment": 3646,
+        "F3_range": 0,
+        "F4_stuck": 0,
+        "F5_stopped_windy": 3,
+        "F6_control_derating": 368,
+        "valid": 309476,
+        "windows": 44951
+      },
+      "test": {
+        "records": 315360,
+        "F1_missing": 17607,
+        "F2_status_curtailment": 12773,
+        "F3_range": 0,
+        "F4_stuck": 0,
+        "F5_stopped_windy": 4,
+        "F6_control_derating": 338,
+        "valid": 284638,
+        "windows": 41665
+      }
+    },
+    "min_target": -Infinity,
+    "windows_before_subsampling": {
+      "train": 78299,
+      "val": 44951,
+      "test": 41665
+    },
+    "feature_mean": {
+      "WindSpeed": 6.292462260083827,
+      "WindSpeedStd": 0.8966574657134716,
+      "RotorSpeed": 10.767273561967665,
+      "Pitch": 4.448044850957801,
+      "Power": 644.8625589684598,
+      "AmbientTemp": 10.717130802448171
+    },
+    "feature_std": {
+      "WindSpeed": 2.7431252281936205,
+      "WindSpeedStd": 0.44691787500494645,
+      "RotorSpeed": 3.8259669123304403,
+      "Pitch": 12.148010452352942,
+      "Power": 629.0624042098136,
+      "AmbientTemp": 6.0205420370981395
+    },
+    "target_unit": "kW"
+  },
+  "predictor": {
+    "lstm": {
+      "spec": {
+        "hidden_dim": 128,
+        "num_layers": 1,
+        "dropout": 0.1
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 182.58615071671187,
+          "best_epoch": 33
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 182.76880340023325,
+          "best_epoch": 84
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 182.4248179817078,
+          "best_epoch": 57
+        },
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 182.86214501058222,
+          "best_epoch": 57
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 182.1950123596021,
+          "best_epoch": 44
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 1,
+            "dropout": 0.3
+          },
+          "val_rmse": 182.6601880667959,
+          "best_epoch": 36
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.1
+          },
+          "val_rmse": 182.72413672386145,
+          "best_epoch": 36
+        },
+        {
+          "spec": {
+            "hidden_dim": 128,
+            "num_layers": 2,
+            "dropout": 0.3
+          },
+          "val_rmse": 182.53681473494154,
+          "best_epoch": 44
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 170.93649660893624,
+          "mae": 116.27407971288143,
+          "bias": 8.54856021368611,
+          "n": 41665
+        }
+      }
+    },
+    "cnn": {
+      "spec": {
+        "channels": 32,
+        "kernel_size": 5,
+        "dropout": 0.2
+      },
+      "selection": [
+        {
+          "spec": {
+            "channels": 32,
+            "kernel_size": 5,
+            "dropout": 0.2
+          },
+          "val_rmse": 184.88050734950994,
+          "best_epoch": 6
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 172.2949514425396,
+          "mae": 118.56953559610456,
+          "bias": 3.9486776344915517,
+          "n": 41665
+        }
+      }
+    },
+    "gru": {
+      "spec": {
+        "hidden_dim": 64,
+        "num_layers": 1,
+        "dropout": 0.1
+      },
+      "selection": [
+        {
+          "spec": {
+            "hidden_dim": 64,
+            "num_layers": 1,
+            "dropout": 0.1
+          },
+          "val_rmse": 181.97549975611054,
+          "best_epoch": 50
+        }
+      ],
+      "test": {
+        "all_windows": {
+          "rmse": 170.39780941672782,
+          "mae": 115.14315081481121,
+          "bias": 1.2589549937930635,
+          "n": 41665
+        }
+      }
+    },
+    "tree": {
+      "spec": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 3,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "test": {
+        "all_windows": {
+          "rmse": 174.54586120332152,
+          "mae": 118.16737196411961,
+          "bias": 2.3654884697784713,
+          "n": 41665
+        }
+      }
+    }
+  },
+  "diffusion": {
+    "selection": [
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0005,
+        "val_mse": 0.11965591001157408,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4352262,
+        "seconds": 3336.4975941181183
+      },
+      {
+        "base_channels": 32,
+        "channel_mults": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "lr": 0.0002,
+        "val_mse": 0.12153606183087384,
+        "best_epoch": 79,
+        "epochs_run": 80,
+        "params": 4352262,
+        "seconds": 3371.8092033863068
+      }
+    ],
+    "selected": {
+      "base_channels": 32,
+      "channel_mults": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "lr": 0.0005
+    },
+    "alpha_bar_T": 2.4285407107527135e-07
+  },
+  "sindy": [
+    {
+      "target": "RotorSpeed",
+      "window": 7,
+      "threshold": 0.5,
+      "heldout_r2": -3.8257187640056145e-08,
+      "n_active": 0,
+      "library_size": 21,
+      "enabled": false,
+      "equation": "dRotorSpeed/dt = 0",
+      "window_candidates": {
+        "7": -3.8257187640056145e-08,
+        "11": -1.635819550704909e-06,
+        "15": -6.383453385216953e-06,
+        "21": -1.1910937250503295e-05,
+        "25": -9.903318433757136e-06
+      }
+    },
+    {
+      "target": "Power",
+      "window": 7,
+      "threshold": 0.5,
+      "heldout_r2": -9.525333410920211e-09,
+      "n_active": 0,
+      "library_size": 21,
+      "enabled": false,
+      "equation": "dPower/dt = 0",
+      "window_candidates": {
+        "7": -9.525333410920211e-09,
+        "11": -3.552274319140736e-08,
+        "15": -8.133592865888772e-08,
+        "21": -2.2110047304124691e-07,
+        "25": -2.041692762189129e-06
+      }
+    }
+  ],
+  "physics": [
+    {
+      "family": "aero",
+      "n_bins": 37,
+      "train_r2": 0.9893452994345019,
+      "heldout_r2": 0.9912258997998254,
+      "cp_eff_max": 0.4965630854494733,
+      "betz_limit": 0.5925925925925926,
+      "cut_in_ms": 3.258018944092023,
+      "rated_reached_ms": 12.226581020072718,
+      "const_cp": 0.47941016259097563,
+      "const_cp_heldout_r2": 0.9865481057754042,
+      "scale_median_kw": 22.36369418013192,
+      "p_hub_pa": 98688.4924705413
+    },
+    {
+      "family": "control",
+      "operating_share_val": 0.8644030554873399,
+      "rotor_heldout_r2": 0.972758004518727,
+      "pitch_heldout_r2": 0.8777274646116017,
+      "lambda_star": 8.734392683622211,
+      "rotor_min_rpm": 8.157350984831279,
+      "rotor_max_rpm": 15.180821336489005,
+      "tsr_law_heldout_r2": 0.96290907298125
+    }
+  ],
+  "registry": {
+    "families": [
+      "range",
+      "rate",
+      "aero",
+      "control"
+    ],
+    "tau": {
+      "range": 0.0,
+      "rate": 0.026573657989501953,
+      "aero": 2.0210115909576416,
+      "control": 1.4017105102539062
+    },
+    "spread": {
+      "range": 0.001,
+      "rate": 0.007204835303127766,
+      "aero": 0.390940397977829,
+      "control": 0.27595141530036926
+    },
+    "trend_features": {},
+    "real_in_envelope": {
+      "train": 0.9610999822616577,
+      "val": 0.9699000120162964,
+      "test": 0.9672386646270752
+    },
+    "real_test_in_family": {
+      "range": 0.9973359107971191,
+      "rate": 0.9949837923049927,
+      "aero": 0.9871594905853271,
+      "control": 0.9865594506263733
+    }
+  },
+  "edit_sensitivity": {
+    "n_windows": 2000,
+    "partial_load_share": 0.5434,
+    "base": {
+      "n": 2000,
+      "leave_envelope": 0.024500012397766113,
+      "leave_range": 0.0034999847412109375,
+      "leave_rate": 0.0059999823570251465,
+      "leave_aero": 0.011500000953674316,
+      "leave_control": 0.0040000081062316895
+    },
+    "power_last|150": {
+      "n": 2000,
+      "leave_envelope": 0.14850002527236938,
+      "leave_range": 0.0034999847412109375,
+      "leave_rate": 0.0059999823570251465,
+      "leave_aero": 0.13950002193450928,
+      "leave_control": 0.0040000081062316895
+    },
+    "power_all|150": {
+      "n": 1696,
+      "leave_envelope": 0.5860849022865295,
+      "leave_range": 0.004127383232116699,
+      "leave_rate": 0.0035377144813537598,
+      "leave_aero": 0.5813679099082947,
+      "leave_control": 0.0666273832321167
+    },
+    "wind_only|150": {
+      "n": 1986,
+      "leave_envelope": 0.08358508348464966,
+      "leave_range": 0.0035246610641479492,
+      "leave_rate": 0.005538761615753174,
+      "leave_aero": 0.07301110029220581,
+      "leave_control": 0.006545841693878174
+    },
+    "consistent|150": {
+      "n": 1986,
+      "leave_envelope": 0.024169206619262695,
+      "leave_range": 0.0035246610641479492,
+      "leave_rate": 0.005538761615753174,
+      "leave_aero": 0.011581063270568848,
+      "leave_control": 0.004028201103210449
+    },
+    "power_last|300": {
+      "n": 1935,
+      "leave_envelope": 0.7870801091194153,
+      "leave_range": 0.003617584705352783,
+      "leave_rate": 0.0056847333908081055,
+      "leave_aero": 0.7824289202690125,
+      "leave_control": 0.00413435697555542
+    },
+    "power_all|300": {
+      "n": 1563,
+      "leave_envelope": 0.9929622411727905,
+      "leave_range": 0.004478573799133301,
+      "leave_rate": 0.003198981285095215,
+      "leave_aero": 0.9929622411727905,
+      "leave_control": 0.07037746906280518
+    },
+    "wind_only|300": {
+      "n": 1903,
+      "leave_envelope": 0.7162375450134277,
+      "leave_range": 0.0036783814430236816,
+      "leave_rate": 0.005780339241027832,
+      "leave_aero": 0.7146610617637634,
+      "leave_control": 0.3021544814109802
+    },
+    "consistent|300": {
+      "n": 1903,
+      "leave_envelope": 0.02522331476211548,
+      "leave_range": 0.0036783814430236816,
+      "leave_rate": 0.005780339241027832,
+      "leave_aero": 0.012086153030395508,
+      "leave_control": 0.004203915596008301
+    },
+    "pitch|5": {
+      "n": 2000,
+      "leave_envelope": 1.0,
+      "leave_range": 0.0034999847412109375,
+      "leave_rate": 0.0059999823570251465,
+      "leave_aero": 0.011500000953674316,
+      "leave_control": 1.0
+    },
+    "rotor|1.5": {
+      "n": 2000,
+      "leave_envelope": 0.41350001096725464,
+      "leave_range": 0.38099998235702515,
+      "leave_rate": 0.0059999823570251465,
+      "leave_aero": 0.011500000953674316,
+      "leave_control": 0.20249998569488525
+    }
+  },
+  "reference": {
+    "persistence": {
+      "rmse": 196.8737044457034,
+      "mae": 128.7060629451606,
+      "bias": 1.729636424409612,
+      "n": 41665
+    },
+    "physics_reference": {
+      "rmse": 195.87099059190413,
+      "mae": 128.4148443660583,
+      "bias": 2.437821672368576,
+      "n": 41665
+    }
+  },
+  "vae": {
+    "best_val_elbo": 28.57477378845215,
+    "val_recon_mae": 0.17764320969581604,
+    "latent_dim": 16
+  },
+  "seconds": 8587.969352722168
+}

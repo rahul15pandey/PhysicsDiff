@@ -1,0 +1,36 @@
+{
+  "10.0": {
+    "params": {
+      "lam_latent": 1.0,
+      "latent_temp": 0.25,
+      "lr": 0.01,
+      "margin_frac": 0.5
+    },
+    "metrics": {
+      "robust_vp": 0.6624444444444445,
+      "valid": 1.0,
+      "independent_valid": 0.8373333333333333,
+      "in_envelope": 0.7988888888888889,
+      "physics_ok": 0.8122222222222222,
+      "valid_oracle": 0.924,
+      "proximity": 0.15846503487974406
+    }
+  },
+  "20.0": {
+    "params": {
+      "lam_latent": 1.0,
+      "latent_temp": 0.5,
+      "lr": 0.01,
+      "margin_frac": 0.5
+    },
+    "metrics": {
+      "robust_vp": 0.2859999999999999,
+      "valid": 1.0,
+      "independent_valid": 0.7171111111111111,
+      "in_envelope": 0.4308888888888888,
+      "physics_ok": 0.5068888888888888,
+      "valid_oracle": 0.8384444444444444,
+      "proximity": 0.28179327740437454
+    }
+  }
+}

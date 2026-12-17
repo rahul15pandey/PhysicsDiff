@@ -1,0 +1,3350 @@
+{
+  "validation": {
+    "PhysDiffCF": {
+      "settings": 30,
+      "changed": 17,
+      "at_end": 1,
+      "rows_added": 261,
+      "cases": [
+        {
+          "experiment": "FD001",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.1,
+            "lam_rul": 0.3,
+            "lam_phys": 0.03,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.08333331346511841,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.1,
+            "lam_rul": 0.3,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.056666672229766846,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.5,
+            "lam_rul": 0.03,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.5,
+            "lam_rul": 0.03,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.1,
+            "lam_rul": 0.3,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.026666700839996338,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.2,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.2,
+            "lam_rul": 0.3,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.050000011920928955,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.1,
+            "lam_rul": 0.3,
+            "lam_phys": 0.1,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.010000050067901611,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.1,
+            "lam_rul": 0.3,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.026666641235351562,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 5.0,
+          "before": {
+            "rho": 0.7,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.85,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.2587064653635025,
+          "at_end": [
+            "rho"
+          ]
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.7,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.7,
+            "lam_rul": 1.0,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.35820895433425903,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 5.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.3,
+            "lam_phys": 0.1,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.019999980926513672,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.2,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.2,
+            "lam_rul": 0.1,
+            "lam_phys": 0.3,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.03333336114883423,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 5.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.1,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 1.0,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.03333336114883423,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 150.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.3,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 300.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 1.0,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.013333380222320557,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.5,
+            "lam_rul": 0.03,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.5,
+            "lam_rul": 0.03,
+            "lam_phys": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.009999990463256836,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.010000050067901611,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.5,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.2,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.2,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.2,
+            "lam_rul": 0.03,
+            "lam_phys": 0.03,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "rho": 0.2,
+            "lam_rul": 0.03,
+            "lam_phys": 0.03,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.03,
+            "lam_phys": 0.03,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.03,
+            "lam_phys": 0.03,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 10.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 20.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 150.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 300.0,
+          "before": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.03,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "rho": 0.3,
+            "lam_rul": 0.1,
+            "lam_phys": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": []
+        }
+      ],
+      "mean_gain": 0.03345274180173874,
+      "max_gain": 0.35820895433425903,
+      "test_mean_change_main": -0.006287386439180934
+    },
+    "Wachter-CF": {
+      "settings": 30,
+      "changed": 21,
+      "at_end": 1,
+      "rows_added": 192,
+      "cases": [
+        {
+          "experiment": "FD001",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.1366666555404663,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.12333333492279053,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0833333432674408,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.2666666507720947,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.13333332538604736,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.23333334922790527,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.1599999964237213,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 5.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.001,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": [
+            "lam0"
+          ]
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 5.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.07999998331069946,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 5.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.5381944477558136,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.5416666865348816,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.12666666507720947,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 150.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 300.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.19333335757255554,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.09000000357627869,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.03666666895151138,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.04666665196418762,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.05333332717418671,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 10.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.06666666269302368,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 20.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.036666661500930786,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 150.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.023333333898335695,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 300.0,
+          "before": {
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lr": 0.01,
+            "lam0": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.013333333656191826,
+          "at_end": []
+        }
+      ],
+      "mean_gain": 0.09943981464020908,
+      "max_gain": 0.5416666865348816,
+      "test_mean_change_main": 0.06697216978727752
+    },
+    "DiCE": {
+      "settings": 18,
+      "changed": 6,
+      "at_end": 2,
+      "rows_added": 78,
+      "cases": [
+        {
+          "experiment": "FD001",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001",
+          "delta": 20.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 20.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 20.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 2.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0033333301544189453,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 20.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 5.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.1,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_prox": 0.1,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 5.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 2.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.013333320617675781,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 5.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 10.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_prox": 2.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.20666666328907013,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 20.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_prox": 2.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.019999999552965164,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 150.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_prox": 62.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.3966666664928198,
+          "at_end": [
+            "lam_prox"
+          ]
+        },
+        {
+          "experiment": "Wind",
+          "delta": 300.0,
+          "before": {
+            "lam_prox": 0.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_prox": 62.5,
+            "lam_div": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.26333334716036916,
+          "at_end": [
+            "lam_prox"
+          ]
+        }
+      ],
+      "mean_gain": 0.050185184848184385,
+      "max_gain": 0.3966666664928198,
+      "test_mean_change_main": 0.011336396676119609
+    },
+    "Registry-CF": {
+      "settings": 18,
+      "changed": 14,
+      "at_end": 0,
+      "rows_added": 156,
+      "cases": [
+        {
+          "experiment": "FD001",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.25999999046325684,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001",
+          "delta": 20.0,
+          "before": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 0.1,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.1499999761581421,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 20.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.036666691303253174,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 0.1,
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.33000004291534424,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 20.0,
+          "before": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.1966666579246521,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.2733333110809326,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 20.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.1300000548362732,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 5.0,
+          "before": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 0.1,
+            "lr": 0.01,
+            "lam0": 0.001,
+            "margin_frac": 0.1
+          },
+          "validation_gain": -0.8159204125404358,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 5.0,
+          "before": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1.0,
+            "lr": 0.01,
+            "lam0": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.08333331346511841,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 5.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1000.0,
+            "lr": 0.01,
+            "lam0": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.46875,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.2256944179534912,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 10.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 20.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 10.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.06000000238418579,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 150.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 100.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.039999961853027344,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 300.0,
+          "before": {
+            "lam_phys": 10.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_phys": 1000.0,
+            "lr": 0.01,
+            "lam0": 0.1,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0599999725818634,
+          "at_end": []
+        }
+      ],
+      "mean_gain": 0.08325133224328359,
+      "max_gain": 0.46875,
+      "test_mean_change_main": 0.10256319228869876
+    },
+    "VAE-CF": {
+      "settings": 30,
+      "changed": 16,
+      "at_end": 5,
+      "rows_added": 246,
+      "cases": [
+        {
+          "experiment": "FD001",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.125,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0033333301544189453,
+          "at_end": [
+            "latent_temp"
+          ]
+        },
+        {
+          "experiment": "FD001",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.0001,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.04666668176651001,
+          "at_end": [
+            "lam_latent"
+          ]
+        },
+        {
+          "experiment": "FD004",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 5.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 100.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 2.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 5.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.125,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": [
+            "latent_temp"
+          ]
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 5.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.125,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.003472268581390381,
+          "at_end": [
+            "latent_temp"
+          ]
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 100.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.25,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 150.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 300.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1000.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": -0.1900000050663948,
+          "at_end": [
+            "lam_latent"
+          ]
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 10.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 2.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.01,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.03333336114883423,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 100.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.013333320617675781,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 10.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.023333311080932617,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 150.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.01,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.036666661500930786,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 300.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 0.001,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0766666829586029,
+          "at_end": []
+        }
+      ],
+      "mean_gain": 0.0022268531223138175,
+      "max_gain": 0.0766666829586029,
+      "test_mean_change_main": 0.028147187702983096
+    },
+    "PhysVAE-CF": {
+      "settings": 30,
+      "changed": 25,
+      "at_end": 2,
+      "rows_added": 276,
+      "cases": [
+        {
+          "experiment": "FD001",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.125,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0033333301544189453,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 10000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.08333337306976318,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD002",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.06000000238418579,
+          "at_end": [
+            "lam_phys"
+          ]
+        },
+        {
+          "experiment": "FD003",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.0001,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 0.1,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.04666668176651001,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.009999990463256836,
+          "at_end": []
+        },
+        {
+          "experiment": "FD004",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 5.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 100.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0005",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1.0,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 2.0,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 0.1
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 5.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.006666660308837891,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0006",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.125,
+            "lr": 0.01,
+            "lam_phys": 10000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 5.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.125,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Battery-B0018",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 100.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.25,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0033333301544189453,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.03333330154418945,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 150.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.016666650772094727,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind",
+          "delta": 300.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.1
+          },
+          "after": {
+            "lam_latent": 1000.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": -0.25333333015441895,
+          "at_end": [
+            "lam_phys"
+          ]
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 10.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": -0.0033333301544189453,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@cnn",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 2.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.013333320617675781,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD001@tree",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.01,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.029999971389770508,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "FD003@tree",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1.0,
+            "margin_frac": 1.0
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 100.0,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": -0.019999980926513672,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@cnn",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.1,
+            "latent_temp": 1.0,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.026666641235351562,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 10.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 10.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": -0.03333330154418945,
+          "at_end": []
+        },
+        {
+          "experiment": "Paris@tree",
+          "delta": 20.0,
+          "before": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 1.0,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.0,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 150.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.01,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 10000.0,
+            "margin_frac": 1.0
+          },
+          "validation_gain": 0.043333351612091064,
+          "at_end": []
+        },
+        {
+          "experiment": "Wind@tree",
+          "delta": 300.0,
+          "before": {
+            "lam_latent": 0.1,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 100.0,
+            "margin_frac": 0.5
+          },
+          "after": {
+            "lam_latent": 0.001,
+            "latent_temp": 0.5,
+            "lr": 0.01,
+            "lam_phys": 1000.0,
+            "margin_frac": 0.5
+          },
+          "validation_gain": 0.1133333146572113,
+          "at_end": []
+        }
+      ],
+      "mean_gain": 0.006222221255302429,
+      "max_gain": 0.1133333146572113,
+      "test_mean_change_main": 0.0378584712399919
+    }
+  },
+  "test_robust_vp": {
+    "PhysDiffCF": {
+      "FD001|10": {
+        "before": 0.8026666764914989,
+        "after": 0.8026666743805011
+      },
+      "FD001|20": {
+        "before": 0.6593333425621192,
+        "after": 0.6593333425621192
+      },
+      "FD002|10": {
+        "before": 0.7084444519877434,
+        "after": 0.622444450929761
+      },
+      "FD002|20": {
+        "before": 0.5744444560259581,
+        "after": 0.5744444560259581
+      },
+      "FD003|10": {
+        "before": 0.7626666749517123,
+        "after": 0.6271111179391543
+      },
+      "FD003|20": {
+        "before": 0.5444444530953964,
+        "after": 0.48133333993454774
+      },
+      "FD004|10": {
+        "before": 0.7942222315818072,
+        "after": 0.8088888935248058
+      },
+      "FD004|20": {
+        "before": 0.5648888937880595,
+        "after": 0.5666666721304258
+      },
+      "Battery|5": {
+        "before": 0.526928680269739,
+        "after": 0.5382113881045725
+      },
+      "Battery|10": {
+        "before": 0.47481805622968093,
+        "after": 0.6276422823529418
+      },
+      "Paris|10": {
+        "before": 0.9960000018278757,
+        "after": 0.9960000018278757
+      },
+      "Paris|20": {
+        "before": 0.9268888980646928,
+        "after": 0.9555555598934492
+      },
+      "FD001@cnn|10": {
+        "before": 0.715185195778807,
+        "after": 0.7166666762779156
+      },
+      "FD001@cnn|20": {
+        "before": 0.5648148212581873,
+        "after": 0.5648148217052221
+      },
+      "FD001@tree|10": {
+        "before": 0.6337037159750859,
+        "after": 0.6337037159750859
+      },
+      "FD001@tree|20": {
+        "before": 0.42740741920967895,
+        "after": 0.42740741920967895
+      },
+      "FD003@tree|10": {
+        "before": 0.7188889004290104,
+        "after": 0.7188889004290104
+      },
+      "FD003@tree|20": {
+        "before": 0.5077777882417043,
+        "after": 0.5077777882417043
+      },
+      "Paris@cnn|10": {
+        "before": 0.962962965220213,
+        "after": 0.962962965220213
+      },
+      "Paris@cnn|20": {
+        "before": 0.9518518542249997,
+        "after": 0.9518518542249997
+      },
+      "Paris@tree|10": {
+        "before": 0.9166666726519664,
+        "after": 0.9166666726519664
+      },
+      "Paris@tree|20": {
+        "before": 0.8674074149876833,
+        "after": 0.8674074149876833
+      }
+    },
+    "Wachter-CF": {
+      "FD001|10": {
+        "before": 0.4662222274392843,
+        "after": 0.5777777845660845
+      },
+      "FD001|20": {
+        "before": 0.2513333360105753,
+        "after": 0.2513333360105753
+      },
+      "FD002|10": {
+        "before": 0.5815555600821972,
+        "after": 0.46511111783484616
+      },
+      "FD002|20": {
+        "before": 0.246444446866711,
+        "after": 0.21022222593426704
+      },
+      "FD003|10": {
+        "before": 0.3242222257206837,
+        "after": 0.6517777838309606
+      },
+      "FD003|20": {
+        "before": 0.16400000177323817,
+        "after": 0.37000000521540644
+      },
+      "FD004|10": {
+        "before": 0.5326666732132435,
+        "after": 0.5086666744947433
+      },
+      "FD004|20": {
+        "before": 0.2391111145168543,
+        "after": 0.30311111559470494
+      },
+      "Battery|5": {
+        "before": 0.2730713264780794,
+        "after": 0.4544715527445078
+      },
+      "Battery|10": {
+        "before": 0.021251819572334206,
+        "after": 0.13373984069359013
+      },
+      "Paris|10": {
+        "before": 0.2240000061194102,
+        "after": 0.2240000061194102
+      },
+      "Paris|20": {
+        "before": 0.03244444573918978,
+        "after": 0.009777777940034866
+      },
+      "FD001@cnn|10": {
+        "before": 0.21259259628752866,
+        "after": 0.2955555617560943
+      },
+      "FD001@cnn|20": {
+        "before": 0.1059259277333816,
+        "after": 0.15148148400088152
+      },
+      "FD001@tree|10": {
+        "before": 0.20740741193294526,
+        "after": 0.2159259312103192
+      },
+      "FD001@tree|20": {
+        "before": 0.21296296802659828,
+        "after": 0.21777778334915637
+      },
+      "FD003@tree|10": {
+        "before": 0.5862963080902894,
+        "after": 0.5751851972689231
+      },
+      "FD003@tree|20": {
+        "before": 0.5640740804125866,
+        "after": 0.5807407479236524
+      },
+      "Paris@cnn|10": {
+        "before": 0.05481481614212195,
+        "after": 0.05444444576899211
+      },
+      "Paris@cnn|20": {
+        "before": 0.016296296666065854,
+        "after": 0.00814814825852712
+      },
+      "Paris@tree|10": {
+        "before": 0.16962963446974755,
+        "after": 0.308518526405096
+      },
+      "Paris@tree|20": {
+        "before": 0.20259259921809036,
+        "after": 0.24444445150593916
+      }
+    },
+    "DiCE": {
+      "FD001|10": {
+        "before": 0.32533334193130337,
+        "after": 0.32533334193130337
+      },
+      "FD001|20": {
+        "before": 0.16000000265737374,
+        "after": 0.16000000265737374
+      },
+      "FD002|10": {
+        "before": 0.41177778837581475,
+        "after": 0.41177778837581475
+      },
+      "FD002|20": {
+        "before": 0.15377778182427088,
+        "after": 0.15377778182427088
+      },
+      "FD003|10": {
+        "before": 0.41400001145899296,
+        "after": 0.41400001145899296
+      },
+      "FD003|20": {
+        "before": 0.2075555610905091,
+        "after": 0.1637777811040481
+      },
+      "FD004|10": {
+        "before": 0.408222232957681,
+        "after": 0.408222232957681
+      },
+      "FD004|20": {
+        "before": 0.23044444953401882,
+        "after": 0.23044444953401882
+      },
+      "Battery|5": {
+        "before": 0.3449781744631097,
+        "after": 0.43089431951322205
+      },
+      "Battery|10": {
+        "before": 0.12954876662992493,
+        "after": 0.16544715937499593
+      },
+      "Paris|10": {
+        "before": 0.0,
+        "after": 0.05377777988711993
+      },
+      "Paris|20": {
+        "before": 0.0,
+        "after": 0.004222222417593002
+      }
+    },
+    "Registry-CF": {
+      "FD001|10": {
+        "before": 0.4700000056872765,
+        "after": 0.6682222295552492
+      },
+      "FD001|20": {
+        "before": 0.26688889163235824,
+        "after": 0.26688889163235824
+      },
+      "FD002|10": {
+        "before": 0.6351111164440711,
+        "after": 0.5522222302109003
+      },
+      "FD002|20": {
+        "before": 0.31822222645084064,
+        "after": 0.2731111145764589
+      },
+      "FD003|10": {
+        "before": 0.3242222257206837,
+        "after": 0.6573333393534024
+      },
+      "FD003|20": {
+        "before": 0.17111111303170523,
+        "after": 0.3937777817746003
+      },
+      "FD004|10": {
+        "before": 0.5773333395024141,
+        "after": 0.6384444531053305
+      },
+      "FD004|20": {
+        "before": 0.337555560618639,
+        "after": 0.3955555616567532
+      },
+      "Battery|5": {
+        "before": 0.3510917049698434,
+        "after": 0.6276422829435366
+      },
+      "Battery|10": {
+        "before": 0.2710334812189294,
+        "after": 0.32479675273161107
+      },
+      "Paris|10": {
+        "before": 0.5442222311347723,
+        "after": 0.5442222311347723
+      },
+      "Paris|20": {
+        "before": 0.09622222478191057,
+        "after": 0.2515555599828561
+      }
+    },
+    "VAE-CF": {
+      "FD001|10": {
+        "before": 0.7655555563916763,
+        "after": 0.7651111116508643
+      },
+      "FD001|20": {
+        "before": 0.5480000007649263,
+        "after": 0.5480000007649263
+      },
+      "FD002|10": {
+        "before": 0.8006666678438584,
+        "after": 0.8006666678438584
+      },
+      "FD002|20": {
+        "before": 0.6051111117502054,
+        "after": 0.6051111117502054
+      },
+      "FD003|10": {
+        "before": 0.7448888907333215,
+        "after": 0.7448888907333215
+      },
+      "FD003|20": {
+        "before": 0.587777778506279,
+        "after": 0.6417777805278698
+      },
+      "FD004|10": {
+        "before": 0.8551111123462518,
+        "after": 0.8551111123462518
+      },
+      "FD004|20": {
+        "before": 0.6762222240368525,
+        "after": 0.6762222240368525
+      },
+      "Battery|5": {
+        "before": 0.5822416306127627,
+        "after": 0.7105691067238407
+      },
+      "Battery|10": {
+        "before": 0.519650655021834,
+        "after": 0.6764227646153148
+      },
+      "Paris|10": {
+        "before": 0.5106666710227727,
+        "after": 0.5097777804732323
+      },
+      "Paris|20": {
+        "before": 0.21111111305654048,
+        "after": 0.21111111305654048
+      },
+      "FD001@cnn|10": {
+        "before": 0.7222222226609787,
+        "after": 0.7107407408207655
+      },
+      "FD001@cnn|20": {
+        "before": 0.5174074084560076,
+        "after": 0.5185185209661722
+      },
+      "FD001@tree|10": {
+        "before": 0.7344444508353869,
+        "after": 0.7292592644691467
+      },
+      "FD001@tree|20": {
+        "before": 0.5414814855655035,
+        "after": 0.5422222267836332
+      },
+      "FD003@tree|10": {
+        "before": 0.8348148190726836,
+        "after": 0.8348148190726836
+      },
+      "FD003@tree|20": {
+        "before": 0.676666670863827,
+        "after": 0.676666670863827
+      },
+      "Paris@cnn|10": {
+        "before": 0.6300000021855037,
+        "after": 0.6044444445768992
+      },
+      "Paris@cnn|20": {
+        "before": 0.1885185209910075,
+        "after": 0.19592592832942804
+      },
+      "Paris@tree|10": {
+        "before": 0.7292592630287011,
+        "after": 0.7196296328802904
+      },
+      "Paris@tree|20": {
+        "before": 0.3377777812878291,
+        "after": 0.3251851886014144
+      }
+    },
+    "PhysVAE-CF": {
+      "FD001|10": {
+        "before": 0.7708888898044824,
+        "after": 0.7677777784566084
+      },
+      "FD001|20": {
+        "before": 0.6673333350320657,
+        "after": 0.7717777804285287
+      },
+      "FD002|10": {
+        "before": 0.8240000014752149,
+        "after": 0.8206666682660579
+      },
+      "FD002|20": {
+        "before": 0.6335555566847324,
+        "after": 0.6653333350022634
+      },
+      "FD003|10": {
+        "before": 0.7448888907333215,
+        "after": 0.7448888907333215
+      },
+      "FD003|20": {
+        "before": 0.5913333343962829,
+        "after": 0.6437777804831664
+      },
+      "FD004|10": {
+        "before": 0.8733333346744379,
+        "after": 0.8788888899981976
+      },
+      "FD004|20": {
+        "before": 0.6937777798622846,
+        "after": 0.6973333356529474
+      },
+      "Battery|5": {
+        "before": 0.6061135374302427,
+        "after": 0.7239837411609364
+      },
+      "Battery|10": {
+        "before": 0.5703056775456433,
+        "after": 0.7182926833629608
+      },
+      "Paris|10": {
+        "before": 0.826222224632899,
+        "after": 0.8186666696270307
+      },
+      "Paris|20": {
+        "before": 0.6048888940364122,
+        "after": 0.6095555580159029
+      },
+      "FD001@cnn|10": {
+        "before": 0.7314814819643894,
+        "after": 0.7144444447755813
+      },
+      "FD001@cnn|20": {
+        "before": 0.5533333346744378,
+        "after": 0.6662963002671798
+      },
+      "FD001@tree|10": {
+        "before": 0.7377777829517921,
+        "after": 0.7377777829517921
+      },
+      "FD001@tree|20": {
+        "before": 0.5525925963868697,
+        "after": 0.5566666711866856
+      },
+      "FD003@tree|10": {
+        "before": 0.8381481538464626,
+        "after": 0.8381481538464626
+      },
+      "FD003@tree|20": {
+        "before": 0.6711111148695151,
+        "after": 0.6711111148695151
+      },
+      "Paris@cnn|10": {
+        "before": 0.7681481511642535,
+        "after": 0.695555556640029
+      },
+      "Paris@cnn|20": {
+        "before": 0.5744444487740596,
+        "after": 0.5559259309868018
+      },
+      "Paris@tree|10": {
+        "before": 0.8677777820825576,
+        "after": 0.8700000050663949
+      },
+      "Paris@tree|20": {
+        "before": 0.5351851905882359,
+        "after": 0.546296303148071
+      }
+    }
+  }
+}

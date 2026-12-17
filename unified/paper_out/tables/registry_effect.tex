@@ -1,0 +1,31 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Effect of the physics registry on each generator: the same generator without $\to$ with the registry (means over query windows, candidates and seeds). For diffusion, the comparison is target-guided diffusion tuned on its own grid. Envelope: in-envelope rate; Phys.\ valid.: validity under the physics oracle (synthetic fleet) or the physics reference forecaster (wind farm). $^{*}$: Holm-corrected $p<0.05$ in a paired sign-flip permutation test over clusters of query windows. For Wind at $\Delta=150$\,kW, Wind at $\Delta=300$\,kW, FD002 at $\Delta=20$, the synthetic fleet at $\Delta=10$ load blocks and the synthetic fleet at $\Delta=20$ load blocks, the two latent methods selected different margins; Section~\mainref{sec:res_registry_effect} of the paper compares them at equal margin.}
+\label{tab:registry_effect}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Latent search: VAE-CF $\to$ PhysVAE-CF} & \multicolumn{3}{c}{Diffusion: target guidance only (tuned) $\to$ PhysDiffCF} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Data set, $\Delta$ & Robust VP & Envelope & Phys.\ valid. & Robust VP & Envelope & Phys.\ valid. \\
+\midrule
+Wind +150 & 0.34 $\to$ 0.69$^{*}$ & 0.44 $\to$ 0.81$^{*}$ & 0.74 $\to$ 0.76 & 0.84 $\to$ 0.93$^{*}$ & 0.85 $\to$ 0.94$^{*}$ & 0.73 $\to$ 0.84$^{*}$ \\
+Wind +300 & 0.03 $\to$ 0.15$^{*}$ & 0.34 $\to$ 0.55$^{*}$ & 0.33 $\to$ 0.33 & 0.81 $\to$ 0.92$^{*}$ & 0.82 $\to$ 0.93$^{*}$ & 0.52 $\to$ 0.87$^{*}$ \\
+FD001 +10 & 0.77 $\to$ 0.77 & 0.99 $\to$ 1.00 & -- & 0.73 $\to$ 0.80 & 0.89 $\to$ 1.00$^{*}$ & -- \\
+FD001 +20 & 0.55 $\to$ 0.77$^{*}$ & 0.62 $\to$ 0.99$^{*}$ & -- & 0.43 $\to$ 0.66$^{*}$ & 0.51 $\to$ 0.99$^{*}$ & -- \\
+FD002 +10 & 0.80 $\to$ 0.82 & 0.97 $\to$ 1.00 & -- & 0.55 $\to$ 0.62 & 0.82 $\to$ 1.00$^{*}$ & -- \\
+FD002 +20 & 0.61 $\to$ 0.67 & 0.86 $\to$ 0.89 & -- & 0.38 $\to$ 0.57$^{*}$ & 0.53 $\to$ 1.00$^{*}$ & -- \\
+FD003 +10 & 0.74 $\to$ 0.74 & 1.00 $\to$ 1.00 & -- & 0.62 $\to$ 0.63 & 0.99 $\to$ 1.00 & -- \\
+FD003 +20 & 0.64 $\to$ 0.64 & 0.99 $\to$ 0.99 & -- & 0.42 $\to$ 0.48$^{*}$ & 0.87 $\to$ 0.99$^{*}$ & -- \\
+FD004 +10 & 0.86 $\to$ 0.88 & 0.97 $\to$ 0.99 & -- & 0.63 $\to$ 0.81$^{*}$ & 0.91 $\to$ 1.00$^{*}$ & -- \\
+FD004 +20 & 0.68 $\to$ 0.70 & 0.95 $\to$ 0.99$^{*}$ & -- & 0.47 $\to$ 0.57$^{*}$ & 0.67 $\to$ 0.99$^{*}$ & -- \\
+Bat. +5 & 0.71 $\to$ 0.72 & 0.90 $\to$ 1.00 & -- & 0.42 $\to$ 0.54 & 0.79 $\to$ 1.00 & -- \\
+Bat. +10 & 0.68 $\to$ 0.72 & 0.82 $\to$ 0.99 & -- & 0.35 $\to$ 0.63 & 0.68 $\to$ 1.00 & -- \\
+Paris +10 & 0.51 $\to$ 0.82$^{*}$ & 0.87 $\to$ 0.97$^{*}$ & 0.78 $\to$ 0.91$^{*}$ & 0.98 $\to$ 1.00$^{*}$ & 0.98 $\to$ 1.00$^{*}$ & 0.99 $\to$ 0.99 \\
+Paris +20 & 0.21 $\to$ 0.61$^{*}$ & 0.63 $\to$ 0.88$^{*}$ & 0.66 $\to$ 0.75$^{*}$ & 0.91 $\to$ 0.96$^{*}$ & 0.97 $\to$ 0.98 & 0.92 $\to$ 0.96$^{*}$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

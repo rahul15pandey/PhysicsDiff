@@ -1,0 +1,266 @@
+{
+  "150.0": {
+    "PhysDiffCF": {
+      "d_WindSpeed": 0.882897830099297,
+      "d_WindSpeedStd": 0.06256843394326135,
+      "d_RotorSpeed": 1.1080983565711053,
+      "d_Pitch": -0.1716206591237851,
+      "d_Power": 265.5363934496292,
+      "d_AmbientTemp": 0.007799702655929583,
+      "share_wind_up": 0.9477777777777778,
+      "share_power_up_wind_flat": 0.028888888888888888
+    },
+    "Wachter-CF": {
+      "d_WindSpeed": -0.00019385859067437555,
+      "d_WindSpeedStd": 1.1436771522416221e-05,
+      "d_RotorSpeed": 0.00019151327219065563,
+      "d_Pitch": 0.02045283348930698,
+      "d_Power": 83.26653099610441,
+      "d_AmbientTemp": 0.05795465979623783,
+      "share_wind_up": 0.0,
+      "share_power_up_wind_flat": 0.62
+    },
+    "DiCE": {
+      "d_WindSpeed": -0.00014272351037624377,
+      "d_WindSpeedStd": 3.4253985451831836e-05,
+      "d_RotorSpeed": 0.0003937574455874701,
+      "d_Pitch": 0.00942106015978087,
+      "d_Power": 83.30068429170689,
+      "d_AmbientTemp": 0.02645293805463037,
+      "share_wind_up": 0.0,
+      "share_power_up_wind_flat": 0.6655555555555556
+    },
+    "Registry-CF": {
+      "d_WindSpeed": -0.010041103253772938,
+      "d_WindSpeedStd": -0.0008165849863290503,
+      "d_RotorSpeed": 0.0644802298136982,
+      "d_Pitch": 0.03793945940051101,
+      "d_Power": 106.31393828852447,
+      "d_AmbientTemp": -0.02442245389231457,
+      "share_wind_up": 0.10444444444444445,
+      "share_power_up_wind_flat": 0.51
+    },
+    "VAE-CF": {
+      "d_WindSpeed": 0.9727033151138456,
+      "d_WindSpeedStd": 0.10062104523169274,
+      "d_RotorSpeed": 1.5724889012041587,
+      "d_Pitch": -3.9294044795963,
+      "d_Power": 180.2834799574126,
+      "d_AmbientTemp": -0.7531564927201917,
+      "share_wind_up": 0.9988888888888889,
+      "share_power_up_wind_flat": 0.0
+    },
+    "PhysVAE-CF": {
+      "d_WindSpeed": 0.8727377261910255,
+      "d_WindSpeedStd": 0.1100231418249965,
+      "d_RotorSpeed": 1.1508377736630182,
+      "d_Pitch": -0.9508986505079751,
+      "d_Power": 195.5146521350681,
+      "d_AmbientTemp": -0.5560490334180819,
+      "share_wind_up": 0.9588888888888889,
+      "share_power_up_wind_flat": 0.0044444444444444444
+    },
+    "NUN (retrieval)": {
+      "d_WindSpeed": 0.9048796544607799,
+      "d_WindSpeedStd": 0.036120575232286505,
+      "d_RotorSpeed": 1.4643106978842861,
+      "d_Pitch": -3.8936690698676077,
+      "d_Power": 165.31447757212658,
+      "d_AmbientTemp": -0.0024975608243513235,
+      "share_wind_up": 0.8977777777777778,
+      "share_power_up_wind_flat": 0.01
+    },
+    "SDEdit (no guidance)": {
+      "d_WindSpeed": 0.044629822659334205,
+      "d_WindSpeedStd": -0.0034182542928102868,
+      "d_RotorSpeed": 0.013895242542240338,
+      "d_Pitch": 0.020188513429998084,
+      "d_Power": 5.229069734095406,
+      "d_AmbientTemp": 0.0560174727733443,
+      "share_wind_up": 0.43222222222222223,
+      "share_power_up_wind_flat": 0.006666666666666667
+    },
+    "Target-only (DiME-style)": {
+      "d_WindSpeed": 0.8715338318268325,
+      "d_WindSpeedStd": 0.06257182941438497,
+      "d_RotorSpeed": 1.0846654690635331,
+      "d_Pitch": -0.08426754285171015,
+      "d_Power": 271.04235771028084,
+      "d_AmbientTemp": 0.003184200321569953,
+      "share_wind_up": 0.9466666666666667,
+      "share_power_up_wind_flat": 0.025555555555555557
+    },
+    "Constraint-only": {
+      "d_WindSpeed": 0.04741731296240916,
+      "d_WindSpeedStd": -0.003540050259792952,
+      "d_RotorSpeed": 0.011347126771677218,
+      "d_Pitch": 0.014709567607964843,
+      "d_Power": 5.224385242525337,
+      "d_AmbientTemp": 0.056740637183123346,
+      "share_wind_up": 0.43222222222222223,
+      "share_power_up_wind_flat": 0.006666666666666667
+    },
+    "Symmetric MSE target": {
+      "d_WindSpeed": 2.113385649062988,
+      "d_WindSpeedStd": 0.8601825219745916,
+      "d_RotorSpeed": 0.3295594634460485,
+      "d_Pitch": -3.2856358850350285,
+      "d_Power": 664.8282201190311,
+      "d_AmbientTemp": 4.438369290544502,
+      "share_wind_up": 0.9755555555555555,
+      "share_power_up_wind_flat": 0.0033333333333333335
+    },
+    "Unanchored (rho=1)": {
+      "d_WindSpeed": 3.242320566771955,
+      "d_WindSpeedStd": 0.38200942163939133,
+      "d_RotorSpeed": 3.7898423421414837,
+      "d_Pitch": -3.174237145885054,
+      "d_Power": 787.7011688428599,
+      "d_AmbientTemp": -0.188008797621674,
+      "share_wind_up": 0.9755555555555555,
+      "share_power_up_wind_flat": 0.0011111111111111111
+    },
+    "PhysDiffCF (transferred)": {
+      "d_WindSpeed": 0.290475151783592,
+      "d_WindSpeedStd": 0.01817340535443721,
+      "d_RotorSpeed": 0.5868351504292421,
+      "d_Pitch": 0.07439607775142718,
+      "d_Power": 170.1297889310801,
+      "d_AmbientTemp": -0.01561077195481784,
+      "share_wind_up": 0.7633333333333333,
+      "share_power_up_wind_flat": 0.16
+    }
+  },
+  "300.0": {
+    "PhysDiffCF": {
+      "d_WindSpeed": 1.7771620024193666,
+      "d_WindSpeedStd": 0.15652291331829246,
+      "d_RotorSpeed": 2.056685191926602,
+      "d_Pitch": -0.08319023864386073,
+      "d_Power": 512.392653228387,
+      "d_AmbientTemp": 0.17936454073754285,
+      "share_wind_up": 0.9855555555555555,
+      "share_power_up_wind_flat": 0.0033333333333333335
+    },
+    "Wachter-CF": {
+      "d_WindSpeed": -0.00023348778285466306,
+      "d_WindSpeedStd": -2.693591523300341e-05,
+      "d_RotorSpeed": 0.0005981428808171179,
+      "d_Pitch": 0.1085808181838404,
+      "d_Power": 168.9015810396505,
+      "d_AmbientTemp": 0.22763709497022314,
+      "share_wind_up": 0.0,
+      "share_power_up_wind_flat": 0.5988888888888889
+    },
+    "DiCE": {
+      "d_WindSpeed": -0.00020256848657512175,
+      "d_WindSpeedStd": -2.5726749780751436e-05,
+      "d_RotorSpeed": 0.00040004279908281395,
+      "d_Pitch": 0.017683146686943027,
+      "d_Power": 167.60829396351312,
+      "d_AmbientTemp": 0.05568265337198759,
+      "share_wind_up": 0.0,
+      "share_power_up_wind_flat": 0.6911111111111111
+    },
+    "Registry-CF": {
+      "d_WindSpeed": -0.0729405079103106,
+      "d_WindSpeedStd": 0.026958507077768635,
+      "d_RotorSpeed": 0.2676280571744464,
+      "d_Pitch": 0.8074164647125867,
+      "d_Power": 204.61115181213376,
+      "d_AmbientTemp": -0.34251616750316743,
+      "share_wind_up": 0.15333333333333332,
+      "share_power_up_wind_flat": 0.3522222222222222
+    },
+    "VAE-CF": {
+      "d_WindSpeed": 0.9152465698075374,
+      "d_WindSpeedStd": 0.10734113767247029,
+      "d_RotorSpeed": 1.0764993134648329,
+      "d_Pitch": -0.3253833888503145,
+      "d_Power": 227.03795230705924,
+      "d_AmbientTemp": -0.48572963774942696,
+      "share_wind_up": 0.95,
+      "share_power_up_wind_flat": 0.0
+    },
+    "PhysVAE-CF": {
+      "d_WindSpeed": 0.8074086966164707,
+      "d_WindSpeedStd": 0.09586073823806329,
+      "d_RotorSpeed": 0.9957668552270525,
+      "d_Pitch": -0.027838374677631627,
+      "d_Power": 207.23587215554727,
+      "d_AmbientTemp": -0.3193444757177865,
+      "share_wind_up": 0.8255555555555556,
+      "share_power_up_wind_flat": 0.0
+    },
+    "NUN (retrieval)": {
+      "d_WindSpeed": 1.3859802198788385,
+      "d_WindSpeedStd": 0.08785870748424633,
+      "d_RotorSpeed": 2.0663910527505753,
+      "d_Pitch": -4.242262001925499,
+      "d_Power": 272.139705727849,
+      "d_AmbientTemp": 0.07146673961019974,
+      "share_wind_up": 0.9566666666666667,
+      "share_power_up_wind_flat": 0.0022222222222222222
+    },
+    "SDEdit (no guidance)": {
+      "d_WindSpeed": 0.044629822659334205,
+      "d_WindSpeedStd": -0.0034182542928102868,
+      "d_RotorSpeed": 0.013895242542240338,
+      "d_Pitch": 0.020188513429998084,
+      "d_Power": 5.229069734095406,
+      "d_AmbientTemp": 0.0560174727733443,
+      "share_wind_up": 0.43222222222222223,
+      "share_power_up_wind_flat": 0.0011111111111111111
+    },
+    "Target-only (DiME-style)": {
+      "d_WindSpeed": 1.7305087717176504,
+      "d_WindSpeedStd": 0.16302829118195872,
+      "d_RotorSpeed": 2.170603502497724,
+      "d_Pitch": 0.5448319085771847,
+      "d_Power": 634.3566023582172,
+      "d_AmbientTemp": 0.3458162948519219,
+      "share_wind_up": 0.9811111111111112,
+      "share_power_up_wind_flat": 0.006666666666666667
+    },
+    "Constraint-only": {
+      "d_WindSpeed": 0.04741731296240916,
+      "d_WindSpeedStd": -0.003540050259792952,
+      "d_RotorSpeed": 0.011347126771677218,
+      "d_Pitch": 0.014709567607964843,
+      "d_Power": 5.224385242525337,
+      "d_AmbientTemp": 0.056740637183123346,
+      "share_wind_up": 0.43222222222222223,
+      "share_power_up_wind_flat": 0.0011111111111111111
+    },
+    "Symmetric MSE target": {
+      "d_WindSpeed": 3.427076713243412,
+      "d_WindSpeedStd": 1.8978301147854144,
+      "d_RotorSpeed": 3.9206234924419117,
+      "d_Pitch": 0.05691090938211302,
+      "d_Power": 876.4114908302322,
+      "d_AmbientTemp": 7.011197697157603,
+      "share_wind_up": 0.81,
+      "share_power_up_wind_flat": 0.0044444444444444444
+    },
+    "Unanchored (rho=1)": {
+      "d_WindSpeed": 5.0072552499038325,
+      "d_WindSpeedStd": 0.6942454932515154,
+      "d_RotorSpeed": 4.654896107400098,
+      "d_Pitch": -0.8625561781324991,
+      "d_Power": 1171.903701244348,
+      "d_AmbientTemp": 0.7874146698567284,
+      "share_wind_up": 1.0,
+      "share_power_up_wind_flat": 0.0
+    },
+    "PhysDiffCF (transferred)": {
+      "d_WindSpeed": 0.3471872755507843,
+      "d_WindSpeedStd": 0.022973056526717776,
+      "d_RotorSpeed": 0.7003342155824351,
+      "d_Pitch": 0.5248830483016961,
+      "d_Power": 260.296863563174,
+      "d_AmbientTemp": -0.02137579626374327,
+      "share_wind_up": 0.7644444444444445,
+      "share_power_up_wind_flat": 0.14
+    }
+  }
+}

@@ -1,0 +1,30 @@
+\begin{table}[h]
+\centering
+\caption{SINDy models: Savitzky--Golay window, held-out $R^2$ on the validation units (wind farm: validation period), active library terms, whether the model enters the registry ($R^2\ge0.05$), and the identified equation in standardized units.}
+\label{tab:sindy}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccl}
+\toprule
+Data set & Target & $w$ & Held-out $R^2$ & Terms & Status & Equation \\
+\midrule
+Wind & RotorSpeed & 7 & -0.000 & 0/21 & rejected & \texttt{\scriptsize dRotorSpeed/dt = 0} \\
+Wind & Power & 7 & -0.000 & 0/21 & rejected & \texttt{\scriptsize dPower/dt = 0} \\
+FD001 & S4 & 25 & 0.179 & 3/21 & used & \texttt{\scriptsize dS4/dt = +0.014 +0.004$\cdot$S4 +0.006$\cdot$S11} \\
+FD001 & S11 & 25 & 0.191 & 2/21 & used & \texttt{\scriptsize dS11/dt = +0.014 +0.010$\cdot$S11} \\
+FD001 & S12 & 25 & 0.145 & 6/21 & used & \texttt{\scriptsize dS12/dt = -0.012 +0.002$\cdot$S12 -0.004$\cdot$S11 -0.003$\cdot$S4 +0.002$\cdot$S7 -0.002$\cdot$S13$^2$} \\
+FD002 & S4 & 15 & 0.081 & 5/21 & used & \texttt{\scriptsize dS4/dt = +0.012 +0.004$\cdot$S4 +0.005$\cdot$S11 +0.003$\cdot$S15 +0.003$\cdot$S4$\cdot$S11} \\
+FD002 & S11 & 15 & 0.116 & 5/21 & used & \texttt{\scriptsize dS11/dt = +0.015 +0.005$\cdot$S11 +0.003$\cdot$S4 +0.003$\cdot$S15 +0.002$\cdot$S17} \\
+FD002 & S12 & 15 & 0.014 & 2/21 & rejected & \texttt{\scriptsize dS12/dt = -0.010 -0.008$\cdot$S11} \\
+FD003 & S4 & 25 & 0.263 & 2/21 & used & \texttt{\scriptsize dS4/dt = +0.011 +0.009$\cdot$S11} \\
+FD003 & S11 & 25 & 0.333 & 4/21 & used & \texttt{\scriptsize dS11/dt = +0.012 +0.006$\cdot$S11 +0.003$\cdot$S17 +0.002$\cdot$S3} \\
+FD003 & S12 & 21 & 0.604 & 4/21 & used & \texttt{\scriptsize dS12/dt = +0.003 +0.007$\cdot$S12 -0.004$\cdot$S15 +0.003$\cdot$S12$\cdot$S7} \\
+FD004 & S4 & 11 & 0.032 & 2/21 & rejected & \texttt{\scriptsize dS4/dt = +0.011 +0.009$\cdot$S11} \\
+FD004 & S11 & 11 & 0.044 & 2/21 & rejected & \texttt{\scriptsize dS11/dt = +0.012 +0.009$\cdot$S11} \\
+FD004 & S12 & 11 & 0.144 & 3/21 & used & \texttt{\scriptsize dS12/dt = -0.009$\cdot$S15 +0.002$\cdot$S12$^2$ +0.003$\cdot$S15$^2$} \\
+Battery-B0005 & Capacity & 7 & -0.260 & 1/10 & rejected & \texttt{\scriptsize dCapacity/dt = -0.022} \\
+Battery-B0006 & Capacity & 7 & -0.037 & 1/10 & rejected & \texttt{\scriptsize dCapacity/dt = -0.020} \\
+Battery-B0018 & Capacity & 7 & -0.050 & 6/10 & rejected & \texttt{\scriptsize dCapacity/dt = -0.024 +0.009$\cdot$Avg\_Temperature -0.007$\cdot$Re +0.007$\cdot$Capacity$^2$ +0.010$\cdot$Capacity$\cdot$Avg\_Temperature +0.006$\cdot$Avg\_Temperature$^2$} \\
+\bottomrule
+\end{tabular}}
+\end{table}

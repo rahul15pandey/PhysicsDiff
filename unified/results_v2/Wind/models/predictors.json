@@ -1,0 +1,119 @@
+{
+  "lstm": {
+    "spec": {
+      "hidden_dim": 128,
+      "num_layers": 1,
+      "dropout": 0.1
+    },
+    "selection": [
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 1,
+          "dropout": 0.1
+        },
+        "val_rmse": 182.58615071671187,
+        "best_epoch": 33
+      },
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 1,
+          "dropout": 0.3
+        },
+        "val_rmse": 182.76880340023325,
+        "best_epoch": 84
+      },
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 2,
+          "dropout": 0.1
+        },
+        "val_rmse": 182.4248179817078,
+        "best_epoch": 57
+      },
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 2,
+          "dropout": 0.3
+        },
+        "val_rmse": 182.86214501058222,
+        "best_epoch": 57
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 1,
+          "dropout": 0.1
+        },
+        "val_rmse": 182.1950123596021,
+        "best_epoch": 44
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 1,
+          "dropout": 0.3
+        },
+        "val_rmse": 182.6601880667959,
+        "best_epoch": 36
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 2,
+          "dropout": 0.1
+        },
+        "val_rmse": 182.72413672386145,
+        "best_epoch": 36
+      },
+      {
+        "spec": {
+          "hidden_dim": 128,
+          "num_layers": 2,
+          "dropout": 0.3
+        },
+        "val_rmse": 182.53681473494154,
+        "best_epoch": 44
+      }
+    ]
+  },
+  "cnn": {
+    "spec": {
+      "channels": 32,
+      "kernel_size": 5,
+      "dropout": 0.2
+    },
+    "selection": [
+      {
+        "spec": {
+          "channels": 32,
+          "kernel_size": 5,
+          "dropout": 0.2
+        },
+        "val_rmse": 184.88050734950994,
+        "best_epoch": 6
+      }
+    ]
+  },
+  "gru": {
+    "spec": {
+      "hidden_dim": 64,
+      "num_layers": 1,
+      "dropout": 0.1
+    },
+    "selection": [
+      {
+        "spec": {
+          "hidden_dim": 64,
+          "num_layers": 1,
+          "dropout": 0.1
+        },
+        "val_rmse": 181.97549975611054,
+        "best_epoch": 50
+      }
+    ]
+  }
+}

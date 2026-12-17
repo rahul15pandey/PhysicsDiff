@@ -1,0 +1,35 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Realism of the counterfactuals on the wind farm, C-MAPSS and the synthetic fleet. Discriminative score: $|a-0.5|$ for the balanced accuracy $a$ of a GRU classifier separating candidates from real test windows whose true target (next-hour power or RUL) is matched to the target $f(\vect{x})+\Delta$ (0: indistinguishable; 0.5: perfectly separable); the last row scores real windows of the training units (wind: training period) in the same way. Nearest-neighbour ratio: distance to the closest training window relative to that of real query windows (1: as close as real held-out data; 0 for NUN by construction, since its candidates are training windows).}
+\label{tab:realism}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{2}{c}{Wind power (kW)} & \multicolumn{10}{c}{Remaining useful life (cycles; load blocks for Paris)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-13}
+Method & Wind +150 & Wind +300 & FD001 +10 & FD001 +20 & FD002 +10 & FD002 +20 & FD003 +10 & FD003 +20 & FD004 +10 & FD004 +20 & Paris +10 & Paris +20 \\
+\midrule
+\multicolumn{13}{l}{\textit{Discriminative score (target-matched)}} \\
+PhysDiffCF & 0.40 & 0.47 & 0.45 & 0.32 & 0.42 & 0.34 & 0.46 & 0.39 & 0.37 & 0.44 & 0.36 & 0.45 \\
+PhysVAE-CF & 0.08 & 0.09 & 0.03 & 0.13 & 0.09 & 0.23 & 0.01 & 0.12 & 0.01 & 0.08 & 0.04 & 0.05 \\
+Wachter-CF & 0.24 & 0.41 & 0.13 & 0.36 & 0.22 & 0.29 & 0.16 & 0.17 & 0.16 & 0.33 & 0.27 & 0.21 \\
+DiCE & 0.25 & 0.42 & 0.10 & 0.31 & 0.18 & 0.32 & 0.09 & 0.34 & 0.15 & 0.35 & 0.17 & 0.21 \\
+Registry-CF & 0.23 & 0.36 & 0.18 & 0.37 & 0.29 & 0.42 & 0.16 & 0.25 & 0.20 & 0.34 & 0.27 & 0.28 \\
+VAE-CF & 0.05 & 0.10 & 0.02 & 0.15 & 0.10 & 0.19 & 0.01 & 0.11 & 0.00 & 0.08 & 0.02 & 0.02 \\
+NUN & 0.16 & 0.18 & 0.07 & 0.10 & 0.08 & 0.13 & 0.06 & 0.08 & 0.08 & 0.16 & 0.22 & 0.22 \\
+\textit{Real windows (training units)} & 0.05 & 0.01 & 0.05 & 0.03 & 0.04 & 0.03 & 0.09 & 0.07 & 0.01 & 0.01 & 0.10 & 0.08 \\
+\midrule
+\multicolumn{13}{l}{\textit{Nearest-neighbour ratio}} \\
+PhysDiffCF & 1.10 & 1.25 & 1.02 & 1.00 & 1.03 & 1.01 & 1.11 & 1.08 & 1.04 & 1.12 & 1.03 & 1.04 \\
+PhysVAE-CF & 1.15 & 1.08 & 1.00 & 1.01 & 1.02 & 1.09 & 1.01 & 1.05 & 1.00 & 1.01 & 0.99 & 0.97 \\
+Wachter-CF & 1.04 & 1.06 & 1.02 & 1.03 & 1.03 & 1.03 & 1.06 & 1.06 & 1.03 & 1.09 & 1.06 & 1.06 \\
+DiCE & 1.04 & 1.06 & 1.03 & 1.06 & 1.04 & 1.06 & 1.07 & 1.06 & 1.06 & 1.13 & 1.08 & 1.11 \\
+Registry-CF & 1.06 & 1.15 & 1.02 & 1.03 & 1.04 & 1.05 & 1.06 & 1.10 & 1.05 & 1.08 & 1.07 & 1.08 \\
+VAE-CF & 1.13 & 1.09 & 1.00 & 1.03 & 1.02 & 1.06 & 1.01 & 1.06 & 1.00 & 1.01 & 0.99 & 0.97 \\
+NUN & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

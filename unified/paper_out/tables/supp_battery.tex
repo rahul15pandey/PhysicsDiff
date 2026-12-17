@@ -1,0 +1,53 @@
+\begin{table}[h]
+\centering
+\caption{Battery folds: test windows eligible under the task rules (true RUL $\ge 15$ cycles, headroom below the RUL cap), windows excluded because the requested change is unreachable ($f(x)+\Delta_{\max}$ exceeds the largest prediction of the explained LSTM over the training windows, so no real training window attains it), and the resulting query windows. $\max f$: largest prediction over the training windows (cycles). NUN slots: share of the $K=3$ retrieval slots filled with a qualifying training window, for $\Delta=5$ / $10$. The other data sets lose no window to this rule.}
+\label{tab:battery_coverage}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Test cell & Eligible & Unreachable & Queries & $\max f$ & NUN slots \\
+\midrule
+B0005 & 91 & 58 & 33 & 29.1 & 1.00 / 1.00 \\
+B0006 & 75 & 0 & 75 & 95.6 & 1.00 / 1.00 \\
+B0018 & 63 & 7 & 56 & 93.7 & 1.00 / 0.99 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[h]
+\centering
+\caption{Battery folds evaluated on every eligible query (no reachability rule; the same tuned settings): robust VP over the reachable / the unreachable queries (unreachable: $f(\vect{x})+\Delta_{\max}$ exceeds the largest prediction of the explained LSTM over the training windows). This is a separate run, so the values on the reachable queries differ slightly from Table~\ref{tab:battery_folds}.}
+\label{tab:battery_allq}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+Cell & $\Delta$ & Reach./unreach. & PhysDiffCF & Wachter-CF & DiCE & Registry-CF & VAE-CF & PhysVAE-CF & NUN \\
+\midrule
+B0005 & 5 & 33/58 & 0.78 / 0.10 & 0.74 / 0.05 & 0.85 / 0.15 & 0.96 / 0.10 & 1.00 / 0.31 & 1.00 / 0.31 & 0.46 / 0.19 \\
+B0006 & 5 & 75/0 & 0.13 / -- & 0.21 / -- & 0.35 / -- & 0.45 / -- & 0.70 / -- & 0.70 / -- & 0.06 / -- \\
+B0018 & 5 & 56/7 & 0.97 / 0.97 & 0.59 / 0.17 & 0.29 / 0.00 & 0.64 / 0.89 & 0.56 / 0.14 & 0.60 / 0.73 & 0.91 / 1.00 \\
+B0005 & 10 & 33/58 & 0.99 / 0.05 & 0.00 / 0.00 & 0.29 / 0.03 & 0.00 / 0.00 & 1.00 / 0.05 & 1.00 / 0.05 & 0.80 / 0.00 \\
+B0006 & 10 & 75/0 & 0.23 / -- & 0.02 / -- & 0.19 / -- & 0.30 / -- & 0.65 / -- & 0.65 / -- & 0.02 / -- \\
+B0018 & 10 & 56/7 & 0.96 / 1.00 & 0.37 / 0.00 & 0.05 / 0.00 & 0.53 / 0.98 & 0.52 / 0.00 & 0.64 / 0.14 & 0.83 / 0.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Robust VP per held-out battery cell (means over query windows, candidates and seeds; reachable queries).}
+\label{tab:battery_folds}
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+Test cell & $\Delta$ & PhysDiffCF & Wachter-CF & DiCE & Registry-CF & VAE-CF & PhysVAE-CF & NUN \\
+\midrule
+B0005 & 5 & 0.76 & 0.74 & 0.87 & 0.97 & 1.00 & 1.00 & 0.46 \\
+B0005 & 10 & 0.98 & 0.00 & 0.28 & 0.00 & 1.00 & 1.00 & 0.80 \\
+B0006 & 5 & 0.13 & 0.21 & 0.35 & 0.45 & 0.70 & 0.70 & 0.06 \\
+B0006 & 10 & 0.23 & 0.02 & 0.19 & 0.30 & 0.65 & 0.65 & 0.02 \\
+B0018 & 5 & 0.96 & 0.61 & 0.28 & 0.66 & 0.56 & 0.60 & 0.91 \\
+B0018 & 10 & 0.95 & 0.37 & 0.06 & 0.54 & 0.52 & 0.64 & 0.83 \\
+\bottomrule
+\end{tabular}
+\end{table}
